@@ -2,48 +2,6 @@
  {
   "k": "h",
   "ty": "Hackathon",
-  "t": "Code For DFW",
-  "o": "n/a",
-  "d": "Submissions close 30 Nov 2026",
-  "e": "2026-11-30",
-  "v": "Online",
-  "f": "Prizes: $0",
-  "el": "See official page",
-  "l": "https://code-for-dfw.devpost.com/",
-  "c": "2026-11-30",
-  "auto": 1
- },
- {
-  "k": "h",
-  "ty": "Hackathon",
-  "t": "Agents that act. Systems that answer.",
-  "o": "studentchakra",
-  "d": "Submissions close 01 Dec 2026",
-  "e": "2026-12-01",
-  "v": "Online",
-  "f": "Prizes: $0",
-  "el": "See official page",
-  "l": "https://accountable-agents.devpost.com/",
-  "c": "2026-11-30",
-  "auto": 1
- },
- {
-  "k": "h",
-  "ty": "Hackathon",
-  "t": "DIU Dev Meetup 2026",
-  "o": "Data Science Club @ DIU",
-  "d": "Submissions close 01 Dec 2026",
-  "e": "2026-12-01",
-  "v": "Online",
-  "f": "Prizes: $0",
-  "el": "See official page",
-  "l": "https://diu-devthon.devpost.com/",
-  "c": "2026-11-30",
-  "auto": 1
- },
- {
-  "k": "h",
-  "ty": "Hackathon",
   "t": "thanksgiving thank you hackathon",
   "o": "shrimat koti",
   "d": "Submissions close 01 Dec 2026",
@@ -52,7 +10,7 @@
   "f": "Prizes: $0",
   "el": "See official page",
   "l": "https://thanksgiving-hackathon.devpost.com/",
-  "c": "2026-11-30",
+  "c": "2026-12-01",
   "auto": 1
  },
  {
@@ -66,7 +24,7 @@
   "f": "Prizes: $200",
   "el": "See official page",
   "l": "https://code-for-change-global.devpost.com/",
-  "c": "2026-11-30",
+  "c": "2026-12-01",
   "auto": 1
  },
  {
@@ -80,7 +38,7 @@
   "f": "Prizes: $0",
   "el": "See official page",
   "l": "https://ml-build-challenge-4.devpost.com/",
-  "c": "2026-11-30",
+  "c": "2026-12-01",
   "auto": 1
  },
  {
@@ -94,21 +52,21 @@
   "f": "Prizes: $0",
   "el": "See official page",
   "l": "https://fanshawe-hacks.devpost.com/",
-  "c": "2026-11-30",
+  "c": "2026-12-01",
   "auto": 1
  },
  {
   "k": "h",
   "ty": "Hackathon",
-  "t": "EAS5440 Technology Innovation & Entrepreneurship (Fall 2026)",
-  "o": "University of Penn",
+  "t": "DIU Dev Meetup 2026",
+  "o": "Data Science Club @ DIU",
   "d": "Submissions close 03 Dec 2026",
   "e": "2026-12-03",
   "v": "Online",
   "f": "Prizes: $0",
   "el": "See official page",
-  "l": "https://eas5440-2630.devpost.com/",
-  "c": "2026-11-30",
+  "l": "https://diu-devthon.devpost.com/",
+  "c": "2026-12-01",
   "auto": 1
  },
  {
@@ -122,7 +80,21 @@
   "f": "Prizes: $300",
   "el": "See official page",
   "l": "https://launchpad-hacks.devpost.com/",
-  "c": "2026-11-30",
+  "c": "2026-12-01",
+  "auto": 1
+ },
+ {
+  "k": "h",
+  "ty": "Hackathon",
+  "t": "Creators AI Winter Challenge ",
+  "o": "Creators AI ",
+  "d": "Submissions close 04 Dec 2026",
+  "e": "2026-12-04",
+  "v": "Online",
+  "f": "Prizes: $0",
+  "el": "See official page",
+  "l": "https://creators-ai-winter-challenge.devpost.com/",
+  "c": "2026-12-01",
   "auto": 1
  },
  {
@@ -136,7 +108,35 @@
   "f": "Prizes: $100,000",
   "el": "See official page",
   "l": "https://kiroween.devpost.com/",
-  "c": "2026-11-30",
+  "c": "2026-12-01",
+  "auto": 1
+ },
+ {
+  "k": "h",
+  "ty": "Hackathon",
+  "t": "PIXL Project Showcase",
+  "o": "PIXL",
+  "d": "Submissions close 04 Dec 2026",
+  "e": "2026-12-04",
+  "v": "Online",
+  "f": "Prizes: $0",
+  "el": "See official page",
+  "l": "https://pixl-project-showcase.devpost.com/",
+  "c": "2026-12-01",
+  "auto": 1
+ },
+ {
+  "k": "h",
+  "ty": "Hackathon",
+  "t": "AI for Medicine: A Global Student Hackathon on the Future of Care",
+  "o": "Open Health AI Collective",
+  "d": "Submissions close 04 Dec 2026",
+  "e": "2026-12-04",
+  "v": "Online",
+  "f": "Prizes: $0",
+  "el": "See official page",
+  "l": "https://ai-for-medicine.devpost.com/",
+  "c": "2026-12-01",
   "auto": 1
  }
 ]
