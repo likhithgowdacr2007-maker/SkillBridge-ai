@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "sources": {
   "j": [
    {
     "name": "Adzuna India",
     "ok": false,
     "count": 0,
-    "error": "HTTP Error 401: Unauthorized"
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
    }
   ],
   "s": [
@@ -25,9 +25,9 @@
   ],
   "f": [
    {
-    "name": "Links checked today: 10 working, 1 could not be reached",
+    "name": "Links checked today: 9 working, 1 could not be reached",
     "ok": true,
-    "count": 11
+    "count": 10
    }
   ]
  }
