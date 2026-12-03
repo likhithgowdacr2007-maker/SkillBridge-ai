@@ -2,48 +2,6 @@
  {
   "k": "h",
   "ty": "Hackathon",
-  "t": "thanksgiving thank you hackathon",
-  "o": "shrimat koti",
-  "d": "Submissions close 01 Dec 2026",
-  "e": "2026-12-01",
-  "v": "Online",
-  "f": "Prizes: $0",
-  "el": "See official page",
-  "l": "https://thanksgiving-hackathon.devpost.com/",
-  "c": "2026-12-01",
-  "auto": 1
- },
- {
-  "k": "h",
-  "ty": "Hackathon",
-  "t": "Code for Change",
-  "o": "HackathonForEveryone",
-  "d": "Submissions close 01 Dec 2026",
-  "e": "2026-12-01",
-  "v": "Online",
-  "f": "Prizes: $200",
-  "el": "See official page",
-  "l": "https://code-for-change-global.devpost.com/",
-  "c": "2026-12-01",
-  "auto": 1
- },
- {
-  "k": "h",
-  "ty": "Hackathon",
-  "t": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-  "o": "ML Empowerment Foundation",
-  "d": "Submissions close 02 Dec 2026",
-  "e": "2026-12-02",
-  "v": "Online",
-  "f": "Prizes: $0",
-  "el": "See official page",
-  "l": "https://ml-build-challenge-4.devpost.com/",
-  "c": "2026-12-01",
-  "auto": 1
- },
- {
-  "k": "h",
-  "ty": "Hackathon",
   "t": "Fanshawe Hacks",
   "o": "club",
   "d": "Submissions close 03 Dec 2026",
@@ -52,7 +10,7 @@
   "f": "Prizes: $0",
   "el": "See official page",
   "l": "https://fanshawe-hacks.devpost.com/",
-  "c": "2026-12-01",
+  "c": "2026-12-03",
   "auto": 1
  },
  {
@@ -66,21 +24,7 @@
   "f": "Prizes: $0",
   "el": "See official page",
   "l": "https://diu-devthon.devpost.com/",
-  "c": "2026-12-01",
-  "auto": 1
- },
- {
-  "k": "h",
-  "ty": "Hackathon",
-  "t": "LaunchPad Hacks (580k In Prizes!)",
-  "o": "Hack4TodayOrg",
-  "d": "Submissions close 04 Dec 2026",
-  "e": "2026-12-04",
-  "v": "Online",
-  "f": "Prizes: $300",
-  "el": "See official page",
-  "l": "https://launchpad-hacks.devpost.com/",
-  "c": "2026-12-01",
+  "c": "2026-12-03",
   "auto": 1
  },
  {
@@ -94,7 +38,21 @@
   "f": "Prizes: $0",
   "el": "See official page",
   "l": "https://creators-ai-winter-challenge.devpost.com/",
-  "c": "2026-12-01",
+  "c": "2026-12-03",
+  "auto": 1
+ },
+ {
+  "k": "h",
+  "ty": "Hackathon",
+  "t": "LaunchPad Hacks (580k In Prizes!)",
+  "o": "Hack4TodayOrg",
+  "d": "Submissions close 04 Dec 2026",
+  "e": "2026-12-04",
+  "v": "Online",
+  "f": "Prizes: $300",
+  "el": "See official page",
+  "l": "https://launchpad-hacks.devpost.com/",
+  "c": "2026-12-03",
   "auto": 1
  },
  {
@@ -108,7 +66,7 @@
   "f": "Prizes: $100,000",
   "el": "See official page",
   "l": "https://kiroween.devpost.com/",
-  "c": "2026-12-01",
+  "c": "2026-12-03",
   "auto": 1
  },
  {
@@ -122,7 +80,7 @@
   "f": "Prizes: $0",
   "el": "See official page",
   "l": "https://pixl-project-showcase.devpost.com/",
-  "c": "2026-12-01",
+  "c": "2026-12-03",
   "auto": 1
  },
  {
@@ -136,7 +94,49 @@
   "f": "Prizes: $0",
   "el": "See official page",
   "l": "https://ai-for-medicine.devpost.com/",
-  "c": "2026-12-01",
+  "c": "2026-12-03",
+  "auto": 1
+ },
+ {
+  "k": "h",
+  "ty": "Hackathon",
+  "t": "Artificiathon 2026",
+  "o": "Monta Vista ",
+  "d": "Submissions close 05 Dec 2026",
+  "e": "2026-12-05",
+  "v": "Online",
+  "f": "Prizes: $0",
+  "el": "See official page",
+  "l": "https://artificiathon-2026.devpost.com/",
+  "c": "2026-12-03",
+  "auto": 1
+ },
+ {
+  "k": "h",
+  "ty": "Hackathon",
+  "t": "Deck the Pixels",
+  "o": "Google",
+  "d": "Submissions close 07 Dec 2026",
+  "e": "2026-12-07",
+  "v": "Online",
+  "f": "Prizes: $25,000",
+  "el": "See official page",
+  "l": "https://deckthepixels.devpost.com/",
+  "c": "2026-12-03",
+  "auto": 1
+ },
+ {
+  "k": "h",
+  "ty": "Hackathon",
+  "t": "Learn AR with SPECS",
+  "o": "Devpost",
+  "d": "Submissions close 07 Dec 2026",
+  "e": "2026-12-07",
+  "v": "Online",
+  "f": "Prizes: $2,500",
+  "el": "See official page",
+  "l": "https://learn-specs.devpost.com/",
+  "c": "2026-12-03",
   "auto": 1
  }
 ]
