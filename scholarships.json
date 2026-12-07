@@ -1,0 +1,550 @@
+[
+ {
+  "id": "nsp-sc-post",
+  "t": "Post Matric Scholarship for SC Students",
+  "o": "Ministry of Social Justice & Empowerment (via NSP)",
+  "ty": "Government",
+  "lv": [
+   "UG",
+   "PG"
+  ],
+  "cat": [
+   "SC"
+  ],
+  "f": "Tuition fee + maintenance allowance, as per scheme norms",
+  "el": "SC students in post-matric courses; family income limit applies",
+  "w": "Yearly cycle on NSP – see portal",
+  "l": "https://scholarships.gov.in/",
+  "v": "All India"
+ },
+ {
+  "id": "nsp-st-post",
+  "t": "Post Matric Scholarship for ST Students",
+  "o": "Ministry of Tribal Affairs (via NSP)",
+  "ty": "Government",
+  "lv": [
+   "UG",
+   "PG"
+  ],
+  "cat": [
+   "ST"
+  ],
+  "f": "Fees + maintenance allowance, as per scheme norms",
+  "el": "ST students in post-matric courses; family income limit applies",
+  "w": "Yearly cycle on NSP – see portal",
+  "l": "https://scholarships.gov.in/",
+  "v": "All India"
+ },
+ {
+  "id": "nsp-yasasvi",
+  "t": "PM YASASVI Scholarship (OBC, EBC, DNT)",
+  "o": "Ministry of Social Justice & Empowerment (via NSP)",
+  "ty": "Government",
+  "lv": [
+   "School",
+   "UG",
+   "PG"
+  ],
+  "cat": [
+   "OBC"
+  ],
+  "f": "Varies by class and course",
+  "el": "OBC / EBC / DNT students; family income limit applies",
+  "w": "Yearly cycle on NSP – see portal",
+  "l": "https://scholarships.gov.in/",
+  "v": "All India"
+ },
+ {
+  "id": "nsp-min-post",
+  "t": "Post Matric Scholarship for Minorities",
+  "o": "Ministry of Minority Affairs (via NSP)",
+  "ty": "Government",
+  "lv": [
+   "UG",
+   "PG"
+  ],
+  "cat": [
+   "Minority"
+  ],
+  "f": "Admission + tuition fee and maintenance allowance",
+  "el": "Notified minority communities; family income limit applies",
+  "w": "Yearly cycle on NSP – see portal",
+  "l": "https://scholarships.gov.in/",
+  "v": "All India"
+ },
+ {
+  "id": "nsp-min-mcm",
+  "t": "Merit-cum-Means Scholarship (Minorities, Professional and Technical Courses)",
+  "o": "Ministry of Minority Affairs (via NSP)",
+  "ty": "Government",
+  "lv": [
+   "UG",
+   "PG"
+  ],
+  "cat": [
+   "Minority",
+   "Merit"
+  ],
+  "f": "Course fee + maintenance allowance",
+  "el": "Minority students in professional / technical courses; merit and income criteria",
+  "w": "Yearly cycle on NSP – see portal",
+  "l": "https://scholarships.gov.in/",
+  "v": "All India"
+ },
+ {
+  "id": "nsp-min-pre",
+  "t": "Pre Matric Scholarship for Minorities",
+  "o": "Ministry of Minority Affairs (via NSP)",
+  "ty": "Government",
+  "lv": [
+   "School"
+  ],
+  "cat": [
+   "Minority"
+  ],
+  "f": "As per scheme norms",
+  "el": "Minority school students; income limit applies. Check which classes are covered this year.",
+  "w": "Yearly cycle on NSP – see portal",
+  "l": "https://scholarships.gov.in/",
+  "v": "All India"
+ },
+ {
+  "id": "nsp-disab",
+  "t": "Post Matric Scholarship for Students with Disabilities",
+  "o": "Dept. of Empowerment of Persons with Disabilities (via NSP)",
+  "ty": "Government",
+  "lv": [
+   "UG",
+   "PG"
+  ],
+  "cat": [
+   "Disability"
+  ],
+  "f": "Fees + maintenance allowance",
+  "el": "Students with benchmark disability; income limit applies",
+  "w": "Yearly cycle on NSP – see portal",
+  "l": "https://scholarships.gov.in/",
+  "v": "All India"
+ },
+ {
+  "id": "csss",
+  "t": "Central Sector Scheme of Scholarship for College and University Students",
+  "o": "Dept. of Higher Education, Ministry of Education (via NSP)",
+  "ty": "Government",
+  "lv": [
+   "UG",
+   "PG"
+  ],
+  "cat": [
+   "Merit",
+   "Income-based"
+  ],
+  "f": "Annual amount for UG and PG years, as per scheme",
+  "el": "Students above the Class 12 board cut-off percentile; family income limit applies",
+  "w": "Yearly cycle on NSP – see portal",
+  "l": "https://scholarships.gov.in/",
+  "v": "All India"
+ },
+ {
+  "id": "nmmss",
+  "t": "National Means-cum-Merit Scholarship (NMMSS)",
+  "o": "Ministry of Education",
+  "ty": "Government",
+  "lv": [
+   "School"
+  ],
+  "cat": [
+   "Merit",
+   "Income-based"
+  ],
+  "f": "Annual scholarship for Classes 9 to 12",
+  "el": "Class 8 pass students from government / aided schools; selection test and income limit",
+  "w": "Yearly cycle on NSP – see portal",
+  "l": "https://scholarships.gov.in/",
+  "v": "All India"
+ },
+ {
+  "id": "aicte-pragati",
+  "t": "AICTE Pragati Scholarship for Girls",
+  "o": "AICTE",
+  "ty": "Government",
+  "lv": [
+   "UG"
+  ],
+  "cat": [
+   "Girls"
+  ],
+  "f": "Annual support for tuition and expenses",
+  "el": "Girl students admitted to AICTE-approved degree / diploma; family income limit; limited per family",
+  "w": "Yearly – see AICTE schemes page",
+  "l": "https://www.aicte-india.org/schemes/students-development-schemes",
+  "v": "All India"
+ },
+ {
+  "id": "aicte-saksham",
+  "t": "AICTE Saksham Scholarship (Specially Abled)",
+  "o": "AICTE",
+  "ty": "Government",
+  "lv": [
+   "UG"
+  ],
+  "cat": [
+   "Disability"
+  ],
+  "f": "Annual support for tuition and expenses",
+  "el": "Students with at least 40% disability in AICTE-approved courses; income limit",
+  "w": "Yearly – see AICTE schemes page",
+  "l": "https://www.aicte-india.org/schemes/students-development-schemes",
+  "v": "All India"
+ },
+ {
+  "id": "aicte-swanath",
+  "t": "AICTE Swanath Scholarship",
+  "o": "AICTE",
+  "ty": "Government",
+  "lv": [
+   "UG"
+  ],
+  "cat": [
+   "Income-based"
+  ],
+  "f": "Annual support for tuition and expenses",
+  "el": "Orphans, wards of armed forces / paramilitary personnel as per scheme",
+  "w": "Yearly – see AICTE schemes page",
+  "l": "https://www.aicte-india.org/schemes/students-development-schemes",
+  "v": "All India"
+ },
+ {
+  "id": "inspire-she",
+  "t": "INSPIRE Scholarship (SHE)",
+  "o": "Department of Science & Technology",
+  "ty": "Government",
+  "lv": [
+   "UG"
+  ],
+  "cat": [
+   "Merit"
+  ],
+  "f": "Annual scholarship + mentorship grant for science degrees",
+  "el": "Top Class 12 performers who take up natural / basic sciences",
+  "w": "Yearly – see INSPIRE portal",
+  "l": "https://online-inspire.gov.in/",
+  "v": "All India"
+ },
+ {
+  "id": "pmss-ksb",
+  "t": "Prime Minister's Scholarship Scheme (Wards of Ex-Servicemen)",
+  "o": "Kendriya Sainik Board",
+  "ty": "Government",
+  "lv": [
+   "UG",
+   "PG"
+  ],
+  "cat": [
+   "Income-based"
+  ],
+  "f": "Monthly scholarship, as per scheme",
+  "el": "Wards of ex-servicemen / widows in professional courses",
+  "w": "Yearly – see KSB website",
+  "l": "https://ksb.gov.in/",
+  "v": "All India"
+ },
+ {
+  "id": "ssp-karnataka",
+  "t": "Karnataka State Scholarship Portal (SSP) – Post Matric and Vidyasiri",
+  "o": "Government of Karnataka",
+  "ty": "State",
+  "lv": [
+   "UG",
+   "PG"
+  ],
+  "cat": [
+   "SC",
+   "ST",
+   "OBC",
+   "Minority"
+  ],
+  "f": "Fee waiver / maintenance support, as per department",
+  "el": "Karnataka domicile students; scheme-wise category and income rules",
+  "w": "Yearly – see SSP portal",
+  "l": "https://ssp.karnataka.gov.in/",
+  "v": "Karnataka"
+ },
+ {
+  "id": "vidyadhan",
+  "t": "Vidyadhan Scholarship",
+  "o": "Sarojini Damodaran Foundation",
+  "ty": "Private / Corporate",
+  "lv": [
+   "School",
+   "UG"
+  ],
+  "cat": [
+   "Merit",
+   "Income-based"
+  ],
+  "f": "Annual support, varies by state programme",
+  "el": "Meritorious students from low-income families; state-wise programmes (includes Karnataka)",
+  "w": "Yearly – see Vidyadhan website",
+  "l": "https://www.vidyadhan.org/",
+  "v": "Karnataka"
+ },
+ {
+  "id": "reliance-ug",
+  "t": "Reliance Foundation Undergraduate Scholarships",
+  "o": "Reliance Foundation",
+  "ty": "Private / Corporate",
+  "lv": [
+   "UG"
+  ],
+  "cat": [
+   "Merit",
+   "Income-based"
+  ],
+  "f": "Up to ₹2 lakh over the degree (as last announced)",
+  "el": "First-year UG students; aptitude test + family income criteria",
+  "w": "Yearly – see official page",
+  "l": "https://www.scholarships.reliancefoundation.org/",
+  "v": "All India"
+ },
+ {
+  "id": "reliance-pg",
+  "t": "Reliance Foundation Postgraduate Scholarships",
+  "o": "Reliance Foundation",
+  "ty": "Private / Corporate",
+  "lv": [
+   "PG"
+  ],
+  "cat": [
+   "Merit"
+  ],
+  "f": "Up to ₹6 lakh (as last announced)",
+  "el": "PG students in selected streams; merit based",
+  "w": "Yearly – see official page",
+  "l": "https://www.scholarships.reliancefoundation.org/",
+  "v": "All India"
+ },
+ {
+  "id": "kotak-kanya",
+  "t": "Kotak Kanya Scholarship",
+  "o": "Kotak Education Foundation",
+  "ty": "Private / Corporate",
+  "lv": [
+   "UG"
+  ],
+  "cat": [
+   "Girls",
+   "Merit",
+   "Income-based"
+  ],
+  "f": "Up to ₹1.5 lakh per year (as last announced)",
+  "el": "Girls with strong Class 12 marks in professional degrees; income limit",
+  "w": "Yearly – see official page",
+  "l": "https://www.kotakeducation.org/",
+  "v": "All India"
+ },
+ {
+  "id": "ongc",
+  "t": "ONGC Foundation Scholarship",
+  "o": "ONGC Foundation",
+  "ty": "Private / Corporate",
+  "lv": [
+   "UG"
+  ],
+  "cat": [
+   "SC",
+   "ST",
+   "OBC",
+   "Girls",
+   "Merit"
+  ],
+  "f": "Fixed annual amount per student",
+  "el": "Engineering / MBBS / MBA students; category quotas and merit rules",
+  "w": "Yearly – see official page",
+  "l": "https://www.ongcscholar.org/",
+  "v": "All India"
+ },
+ {
+  "id": "lic-golden",
+  "t": "LIC Golden Jubilee Scholarship",
+  "o": "LIC of India",
+  "ty": "Private / Corporate",
+  "lv": [
+   "UG",
+   "School"
+  ],
+  "cat": [
+   "Merit",
+   "Income-based"
+  ],
+  "f": "Yearly scholarship, as per scheme",
+  "el": "Students with minimum marks and low family income",
+  "w": "Yearly – see LIC website",
+  "l": "https://licindia.in/",
+  "v": "All India"
+ },
+ {
+  "id": "ffe",
+  "t": "FFE Scholarship (Engineering and Medical)",
+  "o": "Foundation for Excellence",
+  "ty": "Private / Corporate",
+  "lv": [
+   "UG"
+  ],
+  "cat": [
+   "Merit",
+   "Income-based"
+  ],
+  "f": "Support for fees and living costs",
+  "el": "Meritorious students from low-income families",
+  "w": "Yearly – see official page",
+  "l": "https://www.ffe.org/",
+  "v": "All India"
+ },
+ {
+  "id": "nsf-pg",
+  "t": "Narotam Sekhsaria Foundation Scholarship",
+  "o": "Narotam Sekhsaria Foundation",
+  "ty": "Private / Corporate",
+  "lv": [
+   "PG"
+  ],
+  "cat": [
+   "Merit"
+  ],
+  "f": "Interest-free loan scholarship for higher studies",
+  "el": "Indian graduates admitted to Indian or foreign PG programmes",
+  "w": "Yearly – see official page",
+  "l": "https://www.nsfoundation.co.in/",
+  "v": "All India"
+ },
+ {
+  "id": "jn-tata",
+  "t": "J N Tata Endowment Loan Scholarship",
+  "o": "J N Tata Endowment",
+  "ty": "Private / Corporate",
+  "lv": [
+   "PG",
+   "PhD",
+   "Abroad"
+  ],
+  "cat": [
+   "Merit"
+  ],
+  "f": "Loan scholarship for higher studies",
+  "el": "Indian graduates with strong academics; applies to study in India or abroad",
+  "w": "Yearly – see official page",
+  "l": "https://www.jntataendowment.org/",
+  "v": "All India"
+ },
+ {
+  "id": "generation-google",
+  "t": "Generation Google Scholarship (Asia Pacific)",
+  "o": "Google",
+  "ty": "Private / Corporate",
+  "lv": [
+   "UG"
+  ],
+  "cat": [
+   "Merit"
+  ],
+  "f": "Scholarship amount set each year",
+  "el": "Computer science students; academic record and leadership",
+  "w": "Yearly – see Google page",
+  "l": "https://buildyourfuture.withgoogle.com/scholarships",
+  "v": "All India"
+ },
+ {
+  "id": "inlaks",
+  "t": "Inlaks Shivdasani Scholarships",
+  "o": "Inlaks Foundation",
+  "ty": "Private / Corporate",
+  "lv": [
+   "PG",
+   "Abroad"
+  ],
+  "cat": [
+   "Merit"
+  ],
+  "f": "Support for postgraduate study abroad",
+  "el": "Indian students with admission to top universities abroad",
+  "w": "Yearly – see official page",
+  "l": "https://www.inlaksfoundation.org/",
+  "v": "International"
+ },
+ {
+  "id": "chevening",
+  "t": "Chevening Scholarships (UK)",
+  "o": "UK Government",
+  "ty": "International",
+  "lv": [
+   "PG",
+   "Abroad"
+  ],
+  "cat": [
+   "Merit"
+  ],
+  "f": "Fully funded one-year master's in the UK",
+  "el": "Applicants with work experience and leadership potential",
+  "w": "Yearly – see Chevening website",
+  "l": "https://www.chevening.org/",
+  "v": "International"
+ },
+ {
+  "id": "fulbright-nehru",
+  "t": "Fulbright-Nehru Fellowships",
+  "o": "USIEF",
+  "ty": "International",
+  "lv": [
+   "PG",
+   "PhD",
+   "Abroad"
+  ],
+  "cat": [
+   "Merit"
+  ],
+  "f": "Funded study / research in the USA",
+  "el": "Indian students and scholars; programme-wise rules",
+  "w": "Yearly – see USIEF website",
+  "l": "https://www.usief.org.in/",
+  "v": "International"
+ },
+ {
+  "id": "commonwealth",
+  "t": "Commonwealth Scholarships (UK)",
+  "o": "Commonwealth Scholarship Commission",
+  "ty": "International",
+  "lv": [
+   "PG",
+   "PhD",
+   "Abroad"
+  ],
+  "cat": [
+   "Merit"
+  ],
+  "f": "Fully funded study in the UK",
+  "el": "Applicants from eligible Commonwealth countries; nominated through national agencies",
+  "w": "Yearly – see CSC website",
+  "l": "https://cscuk.fcdo.gov.uk/",
+  "v": "International"
+ },
+ {
+  "id": "daad",
+  "t": "DAAD Scholarships (Germany)",
+  "o": "DAAD India",
+  "ty": "International",
+  "lv": [
+   "PG",
+   "PhD",
+   "Abroad"
+  ],
+  "cat": [
+   "Merit"
+  ],
+  "f": "Funded study / research in Germany",
+  "el": "Programme-wise eligibility; see DAAD database",
+  "w": "Yearly – see DAAD India",
+  "l": "https://www.daad.in/",
+  "v": "International"
+ }
+]
