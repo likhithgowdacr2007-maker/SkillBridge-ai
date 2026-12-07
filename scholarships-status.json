@@ -1,0 +1,128 @@
+{
+ "updated": "08 Dec 2026",
+ "iso": "2026-12-08T00:42+05:30",
+ "total": 30,
+ "ok": 21,
+ "items": {
+  "nsp-sc-post": {
+   "ok": true,
+   "code": 200
+  },
+  "nsp-st-post": {
+   "ok": true,
+   "code": 200
+  },
+  "nsp-yasasvi": {
+   "ok": true,
+   "code": 200
+  },
+  "nsp-min-post": {
+   "ok": true,
+   "code": 200
+  },
+  "nsp-min-mcm": {
+   "ok": true,
+   "code": 200
+  },
+  "nsp-min-pre": {
+   "ok": true,
+   "code": 200
+  },
+  "nsp-disab": {
+   "ok": true,
+   "code": 200
+  },
+  "csss": {
+   "ok": true,
+   "code": 200
+  },
+  "nmmss": {
+   "ok": true,
+   "code": 200
+  },
+  "aicte-pragati": {
+   "ok": false,
+   "code": 0
+  },
+  "aicte-saksham": {
+   "ok": false,
+   "code": 0
+  },
+  "aicte-swanath": {
+   "ok": false,
+   "code": 0
+  },
+  "inspire-she": {
+   "ok": false,
+   "code": 0
+  },
+  "pmss-ksb": {
+   "ok": false,
+   "code": 0
+  },
+  "ssp-karnataka": {
+   "ok": false,
+   "code": 0
+  },
+  "vidyadhan": {
+   "ok": true,
+   "code": 200
+  },
+  "reliance-ug": {
+   "ok": true,
+   "code": 200
+  },
+  "reliance-pg": {
+   "ok": true,
+   "code": 200
+  },
+  "kotak-kanya": {
+   "ok": false,
+   "code": 0
+  },
+  "ongc": {
+   "ok": false,
+   "code": 0
+  },
+  "lic-golden": {
+   "ok": true,
+   "code": 200
+  },
+  "ffe": {
+   "ok": true,
+   "code": 200
+  },
+  "nsf-pg": {
+   "ok": true,
+   "code": 200
+  },
+  "jn-tata": {
+   "ok": true,
+   "code": 200
+  },
+  "generation-google": {
+   "ok": true,
+   "code": 200
+  },
+  "inlaks": {
+   "ok": true,
+   "code": 200
+  },
+  "chevening": {
+   "ok": false,
+   "code": 0
+  },
+  "fulbright-nehru": {
+   "ok": true,
+   "code": 200
+  },
+  "commonwealth": {
+   "ok": true,
+   "code": 200
+  },
+  "daad": {
+   "ok": true,
+   "code": 200
+  }
+ }
+}
