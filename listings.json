@@ -72,14 +72,14 @@
  {
   "k": "h",
   "ty": "Hackathon",
-  "t": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-  "o": "ML Empowerment Foundation",
+  "t": "Build Your First AI App",
+  "o": "Yasir Insights",
   "d": "Submissions close 09 Dec 2026",
   "e": "2026-12-09",
   "v": "Online",
   "f": "Prizes: $0",
   "el": "See official page",
-  "l": "https://ml-build-challenge-4.devpost.com/",
+  "l": "https://build-your-first-ai-app.devpost.com/",
   "c": "2026-12-07",
   "auto": 1
  },
@@ -94,20 +94,6 @@
   "f": "Prizes: $280",
   "el": "See official page",
   "l": "https://safespace-hacks.devpost.com/",
-  "c": "2026-12-07",
-  "auto": 1
- },
- {
-  "k": "h",
-  "ty": "Hackathon",
-  "t": "Build Your First AI App",
-  "o": "Yasir Insights",
-  "d": "Submissions close 09 Dec 2026",
-  "e": "2026-12-09",
-  "v": "Online",
-  "f": "Prizes: $0",
-  "el": "See official page",
-  "l": "https://build-your-first-ai-app.devpost.com/",
   "c": "2026-12-07",
   "auto": 1
  },
@@ -136,6 +122,20 @@
   "f": "Prizes: $0",
   "el": "See official page",
   "l": "https://taskforge.devpost.com/",
+  "c": "2026-12-07",
+  "auto": 1
+ },
+ {
+  "k": "h",
+  "ty": "Hackathon",
+  "t": "Green Shift Hacks",
+  "o": "HackathonForEveryone",
+  "d": "Submissions close 10 Dec 2026",
+  "e": "2026-12-10",
+  "v": "Online",
+  "f": "Prizes: $125",
+  "el": "See official page",
+  "l": "https://green-shift-hacks.devpost.com/",
   "c": "2026-12-07",
   "auto": 1
  }
