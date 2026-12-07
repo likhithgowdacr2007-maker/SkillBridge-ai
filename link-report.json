@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06",
+ "checked": "2026-12-07",
  "needs_attention": [
   {
    "kind": "Schemes",
@@ -120,12 +120,6 @@
    "title": "Kaggle Learn",
    "link": "https://www.kaggle.com/learn",
    "result": "gone"
-  },
-  {
-   "kind": "Training",
-   "title": "C-DAC advanced computing courses",
-   "link": "https://www.cdac.in/",
-   "result": "unreachable"
   },
   {
    "kind": "Job fairs",
