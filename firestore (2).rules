@@ -1,0 +1,40 @@
+rules_version = '2';
+// SkillBridge AI - Firestore security rules
+//
+// IMPORTANT: this file REPLACES your current rules, so keep any other collections you use
+// (for example the live listings collection) by copying their rules into the marked section below.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function isAdmin() { return signedIn() && request.auth.token.email == 'likhithadmin@gmail.com'; }
+    function owner(uid) { return signedIn() && request.auth.uid == uid; }
+
+    // ---- coding verification: SERVER-WRITTEN ONLY --------------------------------------------
+    // Cloud Functions use the Admin SDK, which bypasses these rules. Browsers can only READ their own data.
+    match /codingProgress/{uid} {
+      allow read: if owner(uid) || isAdmin();
+      allow write: if false;                  // nobody can edit solved status from the browser
+      match /submissions/{sid} {
+        allow read: if owner(uid) || isAdmin();
+        allow write: if false;
+      }
+    }
+    match /codingLimits/{uid} { allow read, write: if false; }
+
+    // ---- student profile document -------------------------------------------------------------
+    // Students keep writing their own profile, but can never touch the server-owned coding fields.
+    match /students/{uid} {
+      allow read: if owner(uid) || isAdmin();
+      allow create: if owner(uid)
+        && !request.resource.data.keys().hasAny(['csolved', 'cpct', 'cupdated']);
+      allow update: if owner(uid)
+        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['csolved', 'cpct', 'cupdated']);
+      allow delete: if false;
+    }
+
+    // ---- YOUR OTHER EXISTING RULES GO HERE (listings, announcements, etc.) --------------------
+    // Example only - replace with what you already have:
+    // match /listings/{id} { allow read: if true; allow write: if isAdmin(); }
+  }
+}

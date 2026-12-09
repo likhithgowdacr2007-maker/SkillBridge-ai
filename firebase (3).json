@@ -1,0 +1,6 @@
+{
+  "functions": [{ "source": "functions", "codebase": "default", "runtime": "nodejs20",
+                  "ignore": ["node_modules", "test", ".git"] }],
+  "firestore": { "rules": "firestore.rules" },
+  "hosting": { "public": "public", "ignore": ["firebase.json", "**/.*", "**/node_modules/**"] }
+}
