@@ -2,62 +2,6 @@
  {
   "k": "h",
   "ty": "Hackathon",
-  "t": "Taskforge",
-  "o": "HackathonForEveryone",
-  "d": "Submissions close 10 Dec 2026",
-  "e": "2026-12-10",
-  "v": "Online",
-  "f": "Prizes: $0",
-  "el": "See official page",
-  "l": "https://taskforge.devpost.com/",
-  "c": "2026-12-10",
-  "auto": 1
- },
- {
-  "k": "h",
-  "ty": "Hackathon",
-  "t": "Peninsula Innovation Hackathon",
-  "o": "bayhacks",
-  "d": "Submissions close 10 Dec 2026",
-  "e": "2026-12-10",
-  "v": "Online",
-  "f": "Prizes: $0",
-  "el": "See official page",
-  "l": "https://peninsula-innovation-hackathon.devpost.com/",
-  "c": "2026-12-10",
-  "auto": 1
- },
- {
-  "k": "h",
-  "ty": "Hackathon",
-  "t": "Green Shift Hacks",
-  "o": "HackathonForEveryone",
-  "d": "Submissions close 10 Dec 2026",
-  "e": "2026-12-10",
-  "v": "Online",
-  "f": "Prizes: $125",
-  "el": "See official page",
-  "l": "https://green-shift-hacks.devpost.com/",
-  "c": "2026-12-10",
-  "auto": 1
- },
- {
-  "k": "h",
-  "ty": "Hackathon",
-  "t": "AI OpenBuild",
-  "o": "AI OpenBuild",
-  "d": "Submissions close 10 Dec 2026",
-  "e": "2026-12-10",
-  "v": "Online",
-  "f": "Prizes: $150",
-  "el": "See official page",
-  "l": "https://ai-openbuild.devpost.com/",
-  "c": "2026-12-10",
-  "auto": 1
- },
- {
-  "k": "h",
-  "ty": "Hackathon",
   "t": "AWS MSP AI Hackathon",
   "o": "AWS",
   "d": "Submissions close 11 Dec 2026",
@@ -66,21 +10,7 @@
   "f": "Prizes: $64,000",
   "el": "See official page",
   "l": "https://aws-agentic-msp.devpost.com/",
-  "c": "2026-12-10",
-  "auto": 1
- },
- {
-  "k": "h",
-  "ty": "Hackathon",
-  "t": "Creators AI Winter Challenge ",
-  "o": "Creators AI ",
-  "d": "Submissions close 11 Dec 2026",
-  "e": "2026-12-11",
-  "v": "Online",
-  "f": "Prizes: $0",
-  "el": "See official page",
-  "l": "https://creators-ai-winter-challenge.devpost.com/",
-  "c": "2026-12-10",
+  "c": "2026-12-11",
   "auto": 1
  },
  {
@@ -94,7 +24,21 @@
   "f": "Prizes: $0",
   "el": "See official page",
   "l": "https://relate.devpost.com/",
-  "c": "2026-12-10",
+  "c": "2026-12-11",
+  "auto": 1
+ },
+ {
+  "k": "h",
+  "ty": "Hackathon",
+  "t": "Creators AI Winter Challenge ",
+  "o": "Creators AI ",
+  "d": "Submissions close 12 Dec 2026",
+  "e": "2026-12-12",
+  "v": "Online",
+  "f": "Prizes: $0",
+  "el": "See official page",
+  "l": "https://creators-ai-winter-challenge.devpost.com/",
+  "c": "2026-12-11",
   "auto": 1
  },
  {
@@ -108,7 +52,7 @@
   "f": "Prizes: $0",
   "el": "See official page",
   "l": "https://hackathon-girls-who-code.devpost.com/",
-  "c": "2026-12-10",
+  "c": "2026-12-11",
   "auto": 1
  },
  {
@@ -122,7 +66,7 @@
   "f": "Prizes: $50,000",
   "el": "See official page",
   "l": "https://qnx.devpost.com/",
-  "c": "2026-12-10",
+  "c": "2026-12-11",
   "auto": 1
  },
  {
@@ -136,7 +80,63 @@
   "f": "Prizes: $500",
   "el": "See official page",
   "l": "https://silicon-valley-buildathon.devpost.com/",
-  "c": "2026-12-10",
+  "c": "2026-12-11",
+  "auto": 1
+ },
+ {
+  "k": "h",
+  "ty": "Hackathon",
+  "t": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+  "o": "ML Empowerment Foundation",
+  "d": "Submissions close 16 Dec 2026",
+  "e": "2026-12-16",
+  "v": "Online",
+  "f": "Prizes: $0",
+  "el": "See official page",
+  "l": "https://ml-build-challenge-4.devpost.com/",
+  "c": "2026-12-11",
+  "auto": 1
+ },
+ {
+  "k": "h",
+  "ty": "Hackathon",
+  "t": "UGREEN Hackathon 2026 on AI NAS",
+  "o": "UGREEN",
+  "d": "Submissions close 16 Dec 2026",
+  "e": "2026-12-16",
+  "v": "Online",
+  "f": "Prizes: $46,000",
+  "el": "See official page",
+  "l": "https://ugreenhackathon.devpost.com/",
+  "c": "2026-12-11",
+  "auto": 1
+ },
+ {
+  "k": "h",
+  "ty": "Hackathon",
+  "t": "Innovate for Impact",
+  "o": "GlobalInnovationLeague",
+  "d": "Submissions close 18 Dec 2026",
+  "e": "2026-12-18",
+  "v": "Online",
+  "f": "Prizes: $0",
+  "el": "See official page",
+  "l": "https://innovate-for-impact-32265.devpost.com/",
+  "c": "2026-12-11",
+  "auto": 1
+ },
+ {
+  "k": "h",
+  "ty": "Hackathon",
+  "t": "AI Agents for Founders Challenge — HETIC 2026",
+  "o": "HETIC",
+  "d": "Submissions close 18 Dec 2026",
+  "e": "2026-12-18",
+  "v": "Online",
+  "f": "Prizes: €1,000",
+  "el": "See official page",
+  "l": "https://ai-agents-founders-hetic-26.devpost.com/",
+  "c": "2026-12-11",
   "auto": 1
  }
 ]
