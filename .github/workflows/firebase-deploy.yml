@@ -1,0 +1,40 @@
+name: Deploy website to Firebase
+# Firebase Hosting only changes when someone deploys. This workflow deploys the website
+#  - after the daily scholarship check finishes (so the new JSON files go live),
+#  - once more every morning (so other bots that commit data files are also published),
+#  - and whenever you push a change by hand.
+on:
+  push:
+    branches: [main, master]
+  workflow_run:
+    workflows: ["Daily scholarship check"]
+    types: [completed]
+  schedule:
+    - cron: "30 3 * * *"   # about 9:00 AM India time
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: firebase-deploy
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Deploy Hosting
+        env:
+          SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_SKILLBRIDGE_AI_131BE }}
+        run: |
+          if [ -z "$SA" ]; then
+            echo "::error::Secret FIREBASE_SERVICE_ACCOUNT_SKILLBRIDGE_AI_131BE is missing. Add it in GitHub > Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+          printf '%s' "$SA" > "$RUNNER_TEMP/sa.json"
+          export GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/sa.json"
+          PROJECT=$(node -p "require(process.env.RUNNER_TEMP + '/sa.json').project_id")
+          npx -y firebase-tools@13 deploy --only hosting --project "$PROJECT" --non-interactive
+          rm -f "$RUNNER_TEMP/sa.json"
