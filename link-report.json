@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12",
+ "checked": "2026-12-13",
  "needs_attention": [
   {
    "kind": "Schemes",
@@ -12,6 +12,12 @@
    "title": "National Apprenticeship Training Scheme (NATS)",
    "link": "https://nats.education.gov.in/",
    "result": "unreachable"
+  },
+  {
+   "kind": "Schemes",
+   "title": "PM Internship Scheme",
+   "link": "https://pminternship.mca.gov.in/",
+   "result": "gone"
   },
   {
    "kind": "Schemes",
@@ -117,8 +123,20 @@
   },
   {
    "kind": "Job fairs",
+   "title": "Rojgaar Sangam job fair, Bhadohi",
+   "link": "https://rojgaarsangam.up.gov.in/RojgaarMela",
+   "result": "unreachable"
+  },
+  {
+   "kind": "Job fairs",
    "title": "Karnataka job fairs (KSDC)",
    "link": "https://kaushalkar.karnataka.gov.in/",
+   "result": "unreachable"
+  },
+  {
+   "kind": "Job fairs",
+   "title": "Rojgaar Sangam district job fairs",
+   "link": "https://rojgaarsangam.up.gov.in/RojgaarMela",
    "result": "unreachable"
   }
  ]
