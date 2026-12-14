@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "sources": {
   "j": [
    {
     "name": "Adzuna India",
     "ok": true,
-    "count": 24
+    "count": 20
    }
   ],
   "s": [
@@ -24,7 +24,7 @@
   ],
   "f": [
    {
-    "name": "Links checked today: 6 working, 3 could not be reached",
+    "name": "Links checked today: 8 working, 1 could not be reached",
     "ok": true,
     "count": 9
    }
