@@ -1,8 +1,8 @@
 {
- "updated": "23 Dec 2026",
- "iso": "2026-12-23T13:12+05:30",
+ "updated": "24 Dec 2026",
+ "iso": "2026-12-24T13:16+05:30",
  "total": 30,
- "ok": 20,
+ "ok": 21,
  "items": {
   "nsp-sc-post": {
    "ok": true,
@@ -121,8 +121,8 @@
    "code": 200
   },
   "daad": {
-   "ok": false,
-   "code": 0
+   "ok": true,
+   "code": 200
   }
  }
 }
