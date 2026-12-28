@@ -1,16 +1,16 @@
 {
- "updated": "27 Dec 2026",
- "iso": "2026-12-27T13:06+05:30",
+ "updated": "28 Dec 2026",
+ "iso": "2026-12-28T14:07+05:30",
  "sources": [
   {
    "name": "scholarship last date India students",
    "ok": true,
-   "count": 55
+   "count": 52
   },
   {
    "name": "scholarship 2026-27 apply online",
    "ok": true,
-   "count": 70
+   "count": 67
   },
   {
    "name": "NSP National Scholarship Portal",
@@ -20,12 +20,12 @@
   {
    "name": "Karnataka scholarship students",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "name": "AICTE scholarship",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "name": "scholarship for girl students India",
@@ -47,6 +47,13 @@
    "l": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRnZFbXNtNUExRnZTWkdmUFVfNkNRMnI3ZWFtZkJUQ3pWa0podDY3ZGVvbWZiNWx6NGZON2RnNk1PdEpYMFdteUV5dFFfb2loOGxWNlNFcWRURXRiVHd5VWlZaG9FbW1FWm9iaVRuZTdjVjI4U1lENGVHQnpLM0ZjWnZvZFhiZHdWR3YtZ2RqSEFIUXNHck9hMXI3UnB2clFaaWJEVUVwanZNcmdRQ3h3NHBnLUNDWHpYY2U2eHJWbTZPb1VnYTRDZS1fbTJzUmwxX0xDSklkWUlhc3JkWUhmbHFsd9IB6AFBVV95cUxOR2V2LWh2V1o0eFB6MGg0MWgyTTJWOElmVXI2Y1hkdDQxaDBKak9MS0pJQmVYTExQd0xpYXNLREJlLWlIVzZFX0FLQWE5YXBzUkdmNlg2Rm5BMVRSaEg0OGR0REZHb2JPank0cTE3bmdRdVNsUjZ2TnFpVm9YV0JrczNzbXJXa01LMkxGcERpQ3FLWlV5a1FUaW8xeEZPZEhzTUFielNuVnZ3ZC1Cb0tKSXVfc0Q5VF9tMmswaUtUODBvdlZhUWlDWHpJc1ZNTFdzSUNjcThyd3Z4cno0cTRHZkI4dUlxZmp4?oc=5",
    "pd": "2026-12-12",
    "e": "2026-12-28"
+  },
+  {
+   "t": "Dr Rajendra Prasad Scholarship 2026: Class 10, 12 students can get up to ₹30,000; Apply by December 31",
+   "src": "Education Times",
+   "l": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTm5FbFF6OU9GakFZeVJtbVNac2VrT1lhSEFqNGVFZDBUWkR6VURtTTBiZDgyQndLMU4xUUVDWHJJOUdRSUxkUFpaRnNWLVFyaDNHQTBzQnB5QzZ6aks4aW55RVpYdlNlMExGWEcyaEQycUV1SDVoUFZfYm10SVc5bHZQNVBtYTBya3JUTzdvS2tRTDlVWmowNFFJY0hOeV9pVWlCazEzTVVHSzdlWmh3UkNwYXlGUDNwQ1ZsQVJNeDBrcWtjeUZFYXpxRmYwZ05hY2Z1NW9rMnAyQm00SjdMRTJ0TS1vNktPOWwtVlBfRnrSAfYBQVVfeXFMTW43SW0yeEduMEVaVUQzbFlISTdpTTRrRy10SW5IQzVOWE1TbHFBY0NGMWRjM2FUZWsyTE9YSXg4M185aFZQUlpUVmFaeEgwTmdMNUh2SDBOdlNIMjNid05qZXhFSnFvWHdZM3hZUkNyaW03bUlCUm1HZjl2bzNNSGI5NkRJb0xYdHFhSVlmaU1JSUtSSzBjTTBXXy1EakpYalJMZUFia0pQNDlOWGJjeW1aeU1uUTRuV0x5SVB0TXg4Yzc1MV9rRGFvT1RkdU0xQ2xSVDBzUnN0OE9nRlJOOEJWb1dSWEYtTEFlZUNESzRiekoySmZn?oc=5",
+   "pd": "2026-12-28",
+   "e": "2026-12-31"
   },
   {
    "t": "AICTE extends Industry Fellowship Programme 2027 registration deadline to January 15",
@@ -72,14 +79,26 @@
   {
    "t": "NMMS Scholarship 2026: Apply by November 3, Exam on December 12",
    "src": "LiveChennai",
-   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42QlZFNlcxOVk0OEhOWl9GMnhjdWNoam93QWN3Ql9EMktqaURxY1JWaDBDbzZxYkpob2RkT2JrTjVPM0hCQkgyWkNWZ2ZDQmY1cVBVb3YzM0d5OS1COWdkaUttZEYyY1dpTlpFcWdFR0JRaF9KcVJTMlVn?oc=5",
+   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zeTY1NXJuMGFKdTJVOEJ1YTZINzRxWWx6akxWd2thZHZBNnBwX1FBai1MQ3dpOWtDNzgwdExYNmxCQW5iUGpqVVlOM0JrTjd6U3dCV0NaWUJlZjZVcWp2djhmdTJYSkxuRTU5MTFaclJWSHplOGpZR3Jn?oc=5",
    "pd": "2026-12-22",
    "e": "2027-11-03"
+  },
+  {
+   "t": "Haryana POSE Scholarship 2026-27: Eligibility, Last Date",
+   "src": "Education21",
+   "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DT3hSTHYxQmh2OFZLcFBULUZOYWRnV2l3VFFCVlBJbnhzcHBtcW1zR0hraURQU2ZWWFg2b09BRGc5U2tWdFpOWnZ5OS1Sc3R1c0VXQ1VGQkVBQmo1?oc=5",
+   "pd": "2026-12-28"
   },
   {
    "t": "Japan wants 21,000 Indian students: AI and quantum science in focus for master’s and PhD applicants, with more MEXT scholarships being planned",
    "src": "Education Times",
    "l": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQLVpyTFVRSFJyaFlDVjR1ZDhVSVdjLW1zV2Z4UTY1bUVoVDhRbXpFVDlHeFkzS2ZjZzZoMkVQcXhXR1dsTG1WdjJhOUphSnRGWDdKcnBBa2xNQU5qRmkzSElwd3l3eVgxYUF2YzFYUk5odjBqWVVZWWxOYXVySE5yU1FVSkFRODF2a2xVQUJwdjBKMmhKTTF5emNfTG9WRTVVREQyLVNtalB1T0JDMU92cG1WbmVqcjh1aUwtYlNCQUVndHFoZEVqOGwzRERzdEtsZC1uUTU5dE5lclZjNWtMZjFpaXQ1bUpMeW1NVF9lNXBkV2xSNFVpdjdxdE5ndGh1NmNiQjhod3czdkNuR0JLc1h3NU4xVXA3a3JuamlzaUpYOXUwSXpV0gGsAkFVX3lxTFAwQjVJTlFkUnJZSzhFSWR3b0l2S3RkUTJJWUdzQTQ1N2NpUkpEMmJZeHVRWGJPVmc0cnk2Y3N1MWJDUTdrYWFFakRlQ3hVT04tRnZmX1ZwNDB1TEdkb3FtMmZTWHcwN1k1dXh1Z1dnc0NhWE1vckhHbUp1TzZKdmtxU3RZQVRBSHhtSjA4WnhYLVpoSTl2WWp0NjA1VXZrbTJ4RElqcUR3eTNiU3BDX1FsdGFGOWNpTFZNMkhJRkhRRldRMFpfUkhvYVpFTEVTS19yQnNmak0xSVh3NGNuc0pBM1ZZTFlaN2Z2UWp3MG1VcS1wcGFrRGdkQkxDUDFlbFdsTHhHUkRHcWpFeThicmREbHZvWGtiUFQxcklOS1hWTktQckNqVFRXeHNSUA?oc=5",
+   "pd": "2026-12-27"
+  },
+  {
+   "t": "Odisha invites applications for scholarship at top 200 QS-Ranked Universities; Check details here",
+   "src": "Education Times",
+   "l": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQXI5SWMyUE1YOGkwdVpvWENtX0g1OU1lU2lidmdWUjFiVFNEXzlDMGRYdlBzczFRVWN6X0lLWTl5aURQS1FET1F5ZFlJLUVIZHkyV0N3VmFYbnMyaF82Y0kyaEViNzFtUGxVRVBLaTBWU2M5NG9QakdxcEh6QVRDYWtRMHkwVU9UQ1JkaDZ0bnRNX3NGMFcxWEVheTNJRTBlVXA2S1l0dVRKQWdXcTlXTFd4QWVCbnRSN0lxeVNEWGw2U3p0Mld2UFNRN2VzZHEtM0tUOTlYMnluZ2E3ZVVxdGJZM1F5eDhzSERNRnRQZUk2dUJybUNwcm930gH_AUFVX3lxTE8wV3JrUnZUeG5fQ1FpSzdHMXBYci1KRkV0TGxHcnNWZm9fM1FqazhkR2k0dExvOGpyT3BUMllNOHo4WmJDa3hSNGdFU3h2QkVwWmYxd0xaTzNzdlQ5TzNBXzdLaU9PeWo4dDJTZ3ZiazY0azBfRTBmbmpHQ0xGc2xnQ3NxQlc3eFFJQkVaNk5ybXNCZnZUd3c1ZDB4N20yakZGaFBLV0NjQ3BMazZxdUliMnpUZktUUUYyOHdRTDFKQzJpZ0Q4VnN4SXEwQzVEaml4MU5KVEFYRlpnSGhzVlVCb2NqZlF2OHNFWlVtVTdtczRjeURhUFVFdF96MnQ2VQ?oc=5",
    "pd": "2026-12-27"
   },
   {
@@ -95,9 +114,27 @@
    "pd": "2026-12-27"
   },
   {
-   "t": "Kotak Kanya Scholarship: Amount, Eligibility, Documents and Selection",
-   "src": "Education21",
-   "l": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zbFNnYjJPNU84N05RZ29nck04OFAtS1hNaV9xV01fSVBxX09USkx0bDJjWFEwWW05WTM0ekFuOW5tZWdtOUFVSlJwRVBWRm1memFVS1FVc0cxS2x0bVNYYW9XUXk2c2ZoaThGSkpzcWtnTmRy?oc=5",
+   "t": "West Bengal plans major school education reform: 12,000 Shishu Shiksha Kendras to become primary schools, scholarships for classes 5-8 expanded",
+   "src": "Education Times",
+   "l": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOWHNzd2VTZzlaSnZMV2VrTG5BZVVQUFVkakNEa3dVQnNRVG9XaGFudlIxR0RpcFRBTFpZeHh1WHpYdFZybnUzZ1U3VmxCM2lzdnBBaVJnTUlxVnViTDExczVwOU5JUUZNOU9nNWROakc0VE5WV1dHUDZSWUgtaVhLVXVaaG9iZmhJNmJoWXM5Z2RwSURVb3VmMHJrTTN0eHF5N0o1dzgtckVxSG9FMl9DcXFqdUJDd3hFeHl4VTBVV2pFTm16eUdIZURCdjdfUmtoRkR0UjRmWVd0R2ZJd054WE5JNFRwOGZxZlRGQ1lEQnRfSU5lTkV0WkpneW9nd2s2NE9vMG9TS2JfalhmZTZoYXZLeEM4aWFaOTRFOVptNUZVamxBOXAyVzZ30gGvAkFVX3lxTE4yRWtsWFlEYWpZSUZPeHNPRXg4M1lmQVluNk5UTVZpdVpFYWx2WkUyeGZrRXM5TGxKV09Cd3BuTU1rbEVidERCdHBveEFycmh4dV9JMVY1N2dhUC1CUXNNd1JJWlR0cW5JM1ZoQXotYS1HbjdSVUFDNVJwZmx5OGdUa3lXRkI2Z1FIbGRsbkMzUzVFeHc2eUl2V19JNDVubFUzRHBFRHlUVTRRZUpTRnlwODluOGt6UzQ2TTBZcnI3cEQwS2h3WW8xOWR4Nl9STmVIQmpJTVIxV3BwbkZsZU9kU294aEdqQnVGVTEyRmVJY2xBa3o5cDd5dGllZjBMc2o5VEctR2ZpS2dqcHJDU2VwYjdCZ0hXeTktOHl1SWE0eC1lSzNtRmRhMng4REZoYw?oc=5",
+   "pd": "2026-12-27"
+  },
+  {
+   "t": "US-based Odia prof emeritus awards scholarships to 730 Kendrapada students",
+   "src": "The Times of India",
+   "l": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeW1fQzRRaWw4QmlJejh4dWk4YlRsUDVGNlh2TjktMDBuRF9QRWlpM0p4azJZRmRmVDAyR2k3a3ktT0hmLUtfdTdXa0ZUWUpKVXVKaEp6ejZ5WHRxMW8yU19JZ2tuSWZFc0J5VGxSTTRvT2lDR0s0NmV5OHZGbHVrSFF4SDBJMlVpT2liVGZIN0ZqdncyNDhMNGtjbERXM29jeDVTMXRtM2NVQUNDRTA1WmxCNHhYRXVLbmdiUmROc2VtcWJYcS1lYXlOUzhmd2lybUR2RUZzSW9OR0dsaUpQQURULUhWZU050gHuAUFVX3lxTE5Gdl92RXYzc3I1QWptdHpQcFJMWjl0Y2NzRGNzR2xEWTRQc2F1OGsxejlkNkJrSHFSVUwyaTBZLUZEVlVVTU5SVE5VU2QwNVZad3lWZVJBNk5GaUxwRnc5bjF0TW04ZGVydnJQbHc4ckZIR0RhcTl5UHJHY3F0YjJPLVdzOGFDd1ZnNzZ4ZzM2V1RUR3FKMkh0MjF3NE9jRmVRdWowMGRPMHhWVWFEQjdOcVZDcEx0LThsZ2ZleWowZFEwZzJLY0Z2MjJTYXZ5Nm5jbm5fZjRXeDZnMzZKR3V5V3FZbWYtRFJERVdQS2c?oc=5",
+   "pd": "2026-12-27"
+  },
+  {
+   "t": "West Bengal To Upgrade 12,000 Shishu Shiksha Kendras Into Primary Schools, Expands Scholarships For Classes 5 To 8",
+   "src": "The Daily Jagran",
+   "l": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWRpSWtDVVQ0WjlSdFRweXVvOE1HcWtzYmU1aXc4TDRFc0VoV1pvdlg4MG9GSW5VNC1fLUd2VEkyMXpFZ09lTWI5VjY3Rkk5dE1oLUtzdG9GWGpJMFV6V1JRQ3pLb2hHTjNLWGFJLVJramd6bDBRdHNZSVktRjR6MllNb3lUbU4yTGhVVUVnbjJtaUVkUzk3ZEpzcWcwaFV3eG1XVWdyUk04TEp5bEt1QUI5SExybDkyZlJWbjQ0bVJ0ZkJTVW9udkYxUmcxWWRfdlhFOTZVNmlXQUV4MjJfYmREc25pTnV1MTRGemx4UWkzSUZaMTlVcGFid9IBggJBVV95cUxPVnNWX2hfVU5VSTBsbEE5V1M1WThvUkVFWW9LenAyb0N4YkxST0ZDRjBSVEw3UmtoSV9UeVJFS2R5dFNCb3FRekQ4UXBxdGJ2V0RZbnAyVHZ6SnJpam84YUdxOW02N3FJN3FkTFM2M0xlRUNxajdCd2F5ZnFrR0otUXh0UDlPdDlTMjRIVXlKcjJYU29Tcm9CWldYRTA4TWFNQXczY2U0Q1lkZzZ5bHF0MW93eHA3RXNIZnM1ZF96RjJiV295WDBJY0h2WjZObU5rdnc1OWp6WFN0ZG1fTGx3VlQ2YXBGYkpQYjd3TG1lSlpwMG1SV2ZnaHllTmxJTlk5V2c?oc=5",
+   "pd": "2026-12-27"
+  },
+  {
+   "t": "NMMS Scholarship 2026-27 Apply Online - Application Dates, Eligibility, Result",
+   "src": "Careers360",
+   "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93TnVqT2ZpVU9aZnMxY3BzTGlvdzBRaDJlME96eFBfNC1NcFJ4LVE1MDMzR3ZKRkNQdUZ3SXJ4YzZuVnh3dGZtTjFJUk5kQzh6VmNramZES2JBajBQYnMtcFZMWlZ4djMxMjZZR0xhRU8?oc=5",
    "pd": "2026-12-26"
   },
   {
@@ -107,7 +144,7 @@
    "pd": "2026-12-26"
   },
   {
-   "t": "Bengal to upgrade 12,000 Shishu Shiksha Kendras to primary schools, revise scholarships",
+   "t": "West Bengal to double Kanyaratna aid to Rs 2,000; expand scholarships for Classes 5-8",
    "src": "The Indian Express",
    "l": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbjFCUkZKaDVwU0RPTGJQaG5GbFRFMkhqUzFpMVNlZzJNTzBLWllxU09BYTJZWkk2elRiSnV2YWtmUWVCcDE1MkNWRm5PV0RqaFJVSlIxaEwtZDF0Sm53c09QVk5MY0djOGtFNWxreDBfazV1cTN1WmJGUnNFQlNJdjFtX2RaZUIwbkVMcmY5a29hWDlyQk40cWdfZEFSZVF2UTZVOGlvU252RnRydG9NcWJTbEhKMzM5TWt5SDZDSHBXVjFVZUZGMUdNLWdoWU9oaVHSAdgBQVVfeXFMTjJiRjhPOHRVb2hTUWFlRU9pWWhQdlJtOVJHTzhTSFR5aU9RQmF1aHRVUFlRRHZvTjJhRFR0MkYwdEZpdndVcXpJRGgxSEgwcUNEeEszMjZaZFd3V0lKV1dlTWpjZkJUcHI2NlFHaDhSREJqRjRHaVFfdU5yQklQVThaMEZkc3NpeUNMU1prRXpzMXpiWW5vV2NFUGtZNHZWNWZRVWw0WWxGb3hnYmhHVjlQSmlvN3FaMmVKeDU1eTRRNzZ3SlhvTzNZRUxiWm5vVVk0UF9NcDU3?oc=5",
    "pd": "2026-12-26"
@@ -116,12 +153,6 @@
    "t": "US Congress passes 20% cap on international student-athletes: What Indian sports scholarship hopefuls nee",
    "src": "The Times of India",
    "l": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNS3U0ZG1XWjZJRkxDRG5QWkxfSXlZYXFOcllPQmpScWM2SzRid01URnJUTElFWEhrdkx6Rk9pMFprLVVwbFB4a2NWVzU2dU5hUXlOdlNFVENCMnpVS0ozelZkTDhtN09jY0JhMjBIVk5wcWFzUWZLUlYzOWVURW1MT1k2T1NFc2F6QnBHSWxrQTU3MDdMUWg3dVltR2lfOHhBQW9WQjBqVkJVS01kc1RQczVYOEw3d3JLRW9JODlpLTdhMUdBT254aVZfMElFSjZScjdVQ0ppTFB4empSQ1RuWm1PVVp2LVhxaHFkZmhCLWgxa1NfcjgyRmZuOXozSkNiZGd2S3A2WFZ6c19saXdUSzg1eUZsU1BKLTBhOU5lX3BURWvSAagCQVVfeXFMUFNNVC1YREt0OWgzTm02YldOdWstdmRYUzVFR1NJcGJUdlNpeG1sUGYzSXQ4NmF4c3Q1bzhGV3ptQWRBLUJnbTdZWDJDWjljRG5BWE8wX0Zjc2c1azdqUmNJZUFabzBYa1MxT2U5QkszdWY0RHlndGxYRHBiTWRqZkVHWGF0em80OGF5QlhBbFcwVXFRai14VTVfZ1I5OHp4TVM5TFNMSnpIaHJaZ3Z1elpvRktSUmVGNjhCNmJocVRPeDVMMDY3aWUxYm9McHJaSHhMZEhOWkg0dnFzYzZCZ2hxbEczRjV0SXNER2dTOGlfYXlPcHViTUYxWThIMXdfY1k3S093OFZ3WE05QUlibEg3QmFDRGFKVVVTc0hUdXE5Tm93bFdqSkM?oc=5",
-   "pd": "2026-12-25"
-  },
-  {
-   "t": "NMMS Scholarship 2026-27 Apply Online - Application Dates, Eligibility, Result",
-   "src": "Careers360",
-   "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93TnVqT2ZpVU9aZnMxY3BzTGlvdzBRaDJlME96eFBfNC1NcFJ4LVE1MDMzR3ZKRkNQdUZ3SXJ4YzZuVnh3dGZtTjFJUk5kQzh6VmNramZES2JBajBQYnMtcFZMWlZ4djMxMjZZR0xhRU8?oc=5",
    "pd": "2026-12-25"
   },
   {
@@ -149,21 +180,15 @@
    "pd": "2026-12-24"
   },
   {
-   "t": "Scholarships and Fellowships 2026–27: Six Opportunities for Students Across India",
-   "src": "Mangalorean.com",
-   "l": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdlBNMUpqTkZKTXNheVVnT1lKVVBtMm1xRUYwQWZwWnFBZzR3SGo4ZTQ1aHQ0M2VkcjRwT0hFYkJ4X3NFOXJqdVRqN0FoLWNTSlVtVk9JeWVLQ2tYczVNb3VWVWFDdUQtVGRfYUZKS2xhZHprTWF3THNYUjBaaEUwNExxYU9JcnlEMFlDYzllM1ZRSnNpUG11OWxIdktJNllDeWlUOUFJeXFhd0lwU3fSAbYBQVVfeXFMTnV4VmNJWGJyRU04cnY1Mmx1UzZ3Z2lURHgtZkRPcWJnOUQtX1duZE92Zmx6R3REbWJJSVBZMU1NdmFlZi0xT0ROWTdBUHZhN3NfV1FpYmFJNmF0OHE2Wi1fb3BkVTJVVUVQaFlBSEtTVmFDWjREdUMza0JBYzRDRmh6TldBT0g1bE1CQnVsYW5teXhPNHhCd01aZnVDY2xFMlJLOVhVLWkzU2xRd2JGeWxXQlp5Wnc?oc=5",
+   "t": "Odisha Bidesh Sikhyabruti Scholarship 2026-27 applications open for SC and ST students",
+   "src": "Industry Odisha",
+   "l": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0xVbFRTQ3VsSk5IZENnVVFMakt6YUwydjlSby1heGJwbDU1VWpYM2V1QUxZNkJsSnBnUjNLcHJlRTd0eFM5Zm5tNjBqYmEtbXV6Wl9lajljOG41RjRRcElQdTJQUGdlWFI2dmRLLWU3SFc0RGFTaUc4aEFnYkVpSTFPclktNXBTbkVDN3FGNGliektNQ1ZqZUFta2ZLRUpXUGgwZS14Sk5QcjFWNEdQUjRYaEV1bUhBZmJNZThfdGhKU2ZW?oc=5",
    "pd": "2026-12-24"
   },
   {
    "t": "Odisha Bidesh Sikhyabruti Scholarship 2026: Applications open for SC, ST students to study abroad",
    "src": "Careers360",
    "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX3EwTzFfN2c4Y201UDhBblhQWFU0dmlOQzNYOEtaeERrQXdEZDdjRmgtRV9FVmZRcjVsSEY0RS0zNFJ6YmxUQnpGU25tZ3Y0cUotRml4Vkp4WUFEUmR6UElEa2o3ekdhbjhNZ2JKY04yMjhUX3pqQk1vdjctMkJtX3UzWVhSYU02LVFyZjVmV1VXSTFkU3d4ZlNRbFFrV1lQS1Q5cm91MDZoZlRMUDhMSkhyWWdPbW5XVjhKOHppcU5oTU5wd0NVQnJNa2ZEWm1FZURENlM3MXVGbkJGcGYxa9IB5gFBVV95cUxQVE9FRVV2R3RjTC1ZSFVUVzRDU0ZubWRVcHRMRXNBcmNlcmRUUGJpa3JwZUVNYWVBMmdrREVQR2thaklwYmtCUWZBeGthRWdNSkxqbm9PckczaEdvSDBSOTN1QTNwRW5tcDFtb1JZaTg2RTJDNEZYZWZNbXQ0M0Q0bUswWnFwaWpwbXduMzZEOUdnOS1BZFpqZnlIVXhGR2N5dFhfVHFmdWJ2OGVWdl80LTE0dHA2UHVUNTd1VnBVLUR3dmxqaktXSTFQYWJpX3dPTzFzYU1MdVd6bnFBSHEwRDNGbmhPdw?oc=5",
-   "pd": "2026-12-24"
-  },
-  {
-   "t": "Odisha Invites Applications For Scholarship At Top 200 QS-Ranked Universities, Check Details",
-   "src": "NDTV",
-   "l": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT3VuQ0ZFdTRMUDdEUXlycVQwMmczV0QydzhEbW1YSTNZb3hQTDZGSk8xXzF0eGJwQVk0ODl4cDZCOGJOLUVEbWdfMzdBZUJLem10QnRLVmpBV0ktRzFXZndyNUxraFJzbGlDRkkzVDhYcUh6eFBLUllINjhLamZILXAtX3JDSHpzXzdYWUw5VERNTG9scFRBZ3NzbUo4V3dpMFp3WFZMUlFGZE01ek1nSEhrNEg4UHpxbWUtQmZCZDJEcE1TUVF0NkN6aXZoRlhVVUM1UndyYlBVY2ti0gHkAUFVX3lxTFBlSzlVWVlUMG1uQXh0bnhjbTNLb0JpVFJ3a1IweVJJRGhkNnoza29WaGw3R3pOck1ZSlhTZVYyaVpOYmR5dUNlZmo0RVZuVnRDWDJsZ3Y2M1BhaWNMRTdQaktWT29RY05VRG1XWkhQV1JnSU5JOGtxblpWU2RNdmNrTFlGcWNQd2R3RlFXeU9LM1B4OEI5X19tODZFWVpHNTUtRXNKUkU4eEFqSUhTdC15Y0RMTEFMdmthV2tseU80RW9hZmFiT0szOVVoV1dVN2VjaHRUZTJ0eFpFY21ZTnlzR0ZCWg?oc=5",
    "pd": "2026-12-24"
   },
   {
@@ -191,12 +216,6 @@
    "pd": "2026-12-23"
   },
   {
-   "t": "Pre-Matric scholarship scheme: Who is eligible, what are the benefits and how can students apply?",
-   "src": "Education Times",
-   "l": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN1VjU2drSS1laHNkVjlSSXl6c3A5MWhjMjdKcU80QmU5d0FzSzRLbDAtSkU2NWpwYjFib3oxNjU5VkRyRDFwRDBFZmk4ZlFibmx3eUlUTEp4eHNIZVFXdThDRkZUOGFoZWRIc2hBMkIwV0UtdUhTMEs2bjB5TmVhdEZtUjJUSF94aGNxMWxibFY4RnFHRjQwTThUVUdKR2l0Z04xZ01KV2d3dFNPd2FxQ0RhcG1PN3p6a0s3UHpRYXNmYk5EWW5jdmdnU29VOGRBd2hHX001ZnNyQnp2cl9fMmRFTjZHZlJySy1MctIB8gFBVV95cUxPdWV2d3FKRGlNMTZvR3AwV2d6X2tTWTRmWng3dTkxN1dpTVhlZml5WHYxcnl5MEJ5NThxMHRDLUVJODdtNFAwR2I4ZDFmRjlGVFc4cWtES3dkQkxJVFNRMXJqM2Vnd2dlQUdxMzc0Y01idjJkbmhGazlXQzBtWmJOU092Q0FReWc0NlhFeW5SckxSZFo4MVVObUluWDBhNUNnQkxDUUNxZXkzRXVFSk1fY3Z4WU9tSDNNODlORkxXUlJmQlBzcUR6b05vTTVYMXktbzBjS184a0FabjkwOVNoRTVXT3duakl4aG5yYW1yMndLdw?oc=5",
-   "pd": "2026-12-23"
-  },
-  {
    "t": "Study in Poland for Indian Students: Top Universities, Fees, Scholarships & Visa Guide",
    "src": "Y-Axis Overseas Careers",
    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13WTFSZzNCeGMxZml1dnp4bVRTQUFPVC1KSnY4YWN1ams3cFdHWXdhdkxtUG5LTnlvaUZIdnNfN3VrWnBNem12dzBVbEtNUFkzQWlJ?oc=5",
@@ -215,15 +234,33 @@
    "pd": "2026-12-23"
   },
   {
-   "t": "Chandigarh varsity launches CUCET-27, announces scholarships worth Rs 325 crore",
-   "src": "The Tribune",
-   "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObzBLQUJWeXNwbDBBNFptVm0xcFQwOVg3bmhPSGJoVU9HYVdMdl9CSHh1UkRMSGc1bjFxQ1diVl9IdndZMFhIY2kxenJkalp3UHdkUEJ3LWs1ZkRKcEpRc2hBOXZTVURlUEVzWnBmMmRSUEMxSThrREpVTnpxODYyYXRMTmZsN2FDRW9qLVhPWWFvei1nYXpUS2I5M3RZUlh4YXZnYnhXWXpjcndsVDRuT0ZQQWd2MTAtQ1F3RzVONmdFaGfSAcMBQVVfeXFMTm8wS0FCVnlzcGwwQTRabVZtMXBUMDlYN25oT0hiaFVPR2FXTHZfQkh4dVJETEhnNW4xcUNXYlZfSHZ3WTBYSGNpMXpyZGpad1B3ZFBCdy1rNWZESnBKUXNoQTl2U1VEZVBFc1pwZjJkUlBDMUk4a0RKVU56cTg2MmF0TE5mbDdhQ0Vvai1YT1lhb3otZ2F6VEtiOTN0WVJYeGF2Z2J4V1l6Y3J3bFQ0bk9GUEFndjEwLUNRd0c1TjZnRWhn?oc=5",
+   "t": "AICTE Saraswati Scholarship 2026-27: Girl Students Can Apply for â‚¹25,000 Annual Scholarship",
+   "src": "LiveChennai",
+   "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrNko0UlhhTDJvQmlZX2NtSmxCUkVEYVhKRTZwMGEyMk9FWHNnbnVNNlRBdE5MV1ZIVDhQenVrOGJTVW1MTjhVRjZhZ241R1Y1WGMzRlVoNFpDU19SSks3eHFCMDNsVnJaQ29qdTk3VUJoSFVfSzZGQzFNQQ?oc=5",
+   "pd": "2026-12-23"
+  },
+  {
+   "t": "Superior University Opens Spring 2027 Admissions With Scholarships",
+   "src": "ProPakistani",
+   "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTjJuUFN5d09mVnZ3NEp2emRkY0dQdm5ZRjVHc3dEYlhVUWdwbF9MbGY4YXEtNGRZOW1RRDN2SUc3emVfNjh2SHNBeFdCbW1SZnlkbnBER2EwdW04bHpUTVk2c3Jya1hoemhVei1fdUI1RGNWWTFQb1BxTlRzYlFreDAxVVJLRktPUC1UcEhRcW13R2VITEFUOXRlbDRIaGJsWEN6VtIBqgFBVV95cUxPMkhvc2lzNU9MYTUyNlh2UnE3NW4zYURVdmN4SkZzN2toR3ZZWlZubndlWFdPSHFJZU1yV3I2OU40QlNUaVNIMVJxcGtOX1JVRXBaTHhwRGZSbnZXTENwMFptSUZJWVVIanZaRnVwQzBMTzhOeGFmdFMxcjBIQ0tPTHZ6RmVONzc1M2hmSFJvanA1NG1BVThvQVJ6Vll5Ul8xUC04UU1sRGtFZw?oc=5",
+   "pd": "2026-12-23"
+  },
+  {
+   "t": "Ministry of Social Justice and Empowerment Strengthens Educational Empowerment of Scheduled Caste Students through Post-Matric Scholarship Scheme",
+   "src": "Press Information Bureau",
+   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JSGtMQ1lwQVBkc0ZTZ0VMcllGdmVuUy1FeHFZb011UVhuY3NtYmEyTDFralhEbjVtNEUxUXlvekJseEJnak1sYjM0T2YtWVVYN21lR25oOEVXT2dsbFVsXzdFM0Fqc3lyY2hmZXMwWk11QldpUWN0VUtR?oc=5",
    "pd": "2026-12-23"
   },
   {
    "t": "Scholarship Roundup: December 23-2026",
    "src": "MorungExpress",
    "l": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45YTJqM2Q1WFhELUY3N2d1U1VXemplU3VhU3dYd29YSW1qaFh6ZHJvSklYbDB6TXZ0UGthUjRRd0tRNEszZ19qX2x2VkRJalVYa2RlZmdNdWRFRFh1MEVpb0JQc0xLZ29pb245WTRkQl9KWmlO?oc=5",
+   "pd": "2026-12-22"
+  },
+  {
+   "t": "DT Next Campus | Applications open for TP Scholarship Programme 2026-27; here is how you can apply",
+   "src": "DT Next",
+   "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRmNjLUE1bUJLRnBMdmo0NnpXVXNWNEpzT0ppTlVZQzlJR204bUxYckw1UGFfYXhKeVFuQVVsaDk1aXJrMmx3T21HcUg3RkhUOEFBNFNjdEt1VXozenFzcjc3b0o3VXhJOFRVYzFhQUNyeVMycmtIX0tLNkN6RTEtTTdCQm1oVWlVN0pveVRpMUxsMUlUMW9jYVBWa1hlMDl4UHdoS3RqTll3SmppeTEzQ3VhNWpTbkpTZHZTT0cxSE5wdVJReENlR200cVbSAdoBQVVfeXFMUGl1akRvNktYTjhTc1E2THV4TjZxZUhkaTJYU2xvR1NESHk2VmI1SHMyaEFPMlN5a3JwcHZVc1NTX1NwaWczY2QwQ2o2a3M0S0tfWVJ2dTlGa213Mng1T3p2WkhtcHQySm1OVWlCYWw2cHAzOVFpVWhzTVgwTTJBNGhDeU5faFFoM19rbnJtSHVkX280V1cwVG1INkNEMzYzMDJ5NEU1cGNzekRlTl8xTkc5eHVyZzN5NGp1amhKNVFNckRwZXZqaW9KZHlWQmk5MFRocW43dGRRTFE?oc=5",
    "pd": "2026-12-22"
   },
   {
@@ -236,12 +273,6 @@
    "t": "100% Fully Funded Scholarships in Germany for Indian Students",
    "src": "Shiksha.com",
    "l": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYU4zUkxRRUhxSHlNRGg1TnctZ0F6eDhvQ28xems2aVdGQy13VjRfLS1QZUpTNlJQZ0VFVS1ackJicnRvRTRLZDVINkhsWFBrRk5jd1V3WWNkSGNxUzhVZ1kyNmFRZm1PVFRTd1p4OVBla1FnXzBYak41TDYteFV2eVVGMGFnX1hsX1VMbE1xR19HOGhsY0ZQYTV5QnNLdFZYdW9Ic1oxTEFKY0RGRzJxLQ?oc=5",
-   "pd": "2026-12-22"
-  },
-  {
-   "t": "DT Next Campus | Applications open for TP Scholarship Programme 2026-27; here is how you can apply",
-   "src": "DT Next",
-   "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRmNjLUE1bUJLRnBMdmo0NnpXVXNWNEpzT0ppTlVZQzlJR204bUxYckw1UGFfYXhKeVFuQVVsaDk1aXJrMmx3T21HcUg3RkhUOEFBNFNjdEt1VXozenFzcjc3b0o3VXhJOFRVYzFhQUNyeVMycmtIX0tLNkN6RTEtTTdCQm1oVWlVN0pveVRpMUxsMUlUMW9jYVBWa1hlMDl4UHdoS3RqTll3SmppeTEzQ3VhNWpTbkpTZHZTT0cxSE5wdVJReENlR200cVbSAdoBQVVfeXFMUGl1akRvNktYTjhTc1E2THV4TjZxZUhkaTJYU2xvR1NESHk2VmI1SHMyaEFPMlN5a3JwcHZVc1NTX1NwaWczY2QwQ2o2a3M0S0tfWVJ2dTlGa213Mng1T3p2WkhtcHQySm1OVWlCYWw2cHAzOVFpVWhzTVgwTTJBNGhDeU5faFFoM19rbnJtSHVkX280V1cwVG1INkNEMzYzMDJ5NEU1cGNzekRlTl8xTkc5eHVyZzN5NGp1amhKNVFNckRwZXZqaW9KZHlWQmk5MFRocW43dGRRTFE?oc=5",
    "pd": "2026-12-22"
   },
   {
@@ -293,12 +324,6 @@
    "pd": "2026-12-21"
   },
   {
-   "t": "Karnataka NMMSS Scholarships: 13,498 In 2026-27, Lok Sabha",
-   "src": "The Bengaluru Live",
-   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQODdUYllRdDBVeFdUZkVxOE9EVU15RUlEV25BZTZ5UmdqdXpVR0dYUS1xdVhDa0JFTjhaVWQxVVlJc0JBcUM3bVl4WEtQZTRFcFVEVFNfanJ5c2h1TjhtRjVXRkl0bENRb0xsRmEtcFJER1VRd0k1MXQ5SG9nNGpLQ0M4RmlxMnRhdDNsQzVDT1M5SnBTSURBUGNwSndVNXZPc2c?oc=5",
-   "pd": "2026-12-21"
-  },
-  {
    "t": "Jammu Kashmir Gets Rs 258.79 Crore Under Special Scholarship Scheme For Higher Education in 2025-26: Centre",
    "src": "Kashmir Life",
    "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd2hFSjNnTGVVVEtBMWhtbmw0QXhhbkg2ZW9mdGNVZHVzaXpobl9wRjZvbVFGN2RuSlhnVXNRd19WNTlsLWVudUVtN3BKTW5yWmtzd3NuMGtQM1FqRzd0SnRldmtoSk1ySnB5ZFlQVkNtVk9CUi1yOVpQTC1XemY3N2VTM2NVaDZjTzUzcHVyZkVyejh2MGtUSEF4djdCUHhxZktwSzRMa0pUbEU1cHFoOV9zdDJGdGtGekJJTGp1aEdPVlBLOFlMMmxianVFcWNmSExxVA?oc=5",
@@ -309,12 +334,6 @@
    "src": "NDTV Profit",
    "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRWZyZ1F5V2lWV2k3T08yOW40YjF6bks2emxWeEI1M0ozRWw5b1BpSWxkOXh4eHdTMmNXTlp2Z1BiMjc4VGh5bjZaeTVvSTRtUzRTNmVvMk5UUlY4YjJmMENJeFpycjlYUmJRcU5tb3dCSGd0N3RURmFyZnJPbTlRSHJRZUYwUmd1M3hVMGFKYkZWa3JWeTltZFloWWZXRE9MdndENkVmOGhYVTF4M1R6UnRYY0ZkaXE2cWF5LWY0TE1hN0lyX3FpaktvTjFNN3lN?oc=5",
    "pd": "2026-12-21"
-  },
-  {
-   "t": "BSEB free JEE, NEET coaching in Patna: Hostel, meals and monthly scholarship for students; Check centres, eligibility and selection exam date",
-   "src": "Education Times",
-   "l": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOSlZrcmNvZ2sxMDVKbXJFYV9wMlhKUzdLTUFmVGJQYUl5XzY3QkhjUm8tc0JsR19JOTBQOW52LVdfOXlGWUMxRlBRT01SN0QtY0ZBWUNfMjdyR2xCYUpnS3NWMkx6Q1FCdXVOWHJvNWJXa1hTbjItQ2xIYWV1SVpCSThGYkgwU256cG5PT1lwQ05zdTFJMXlKQlo1Y1oxcGh6dV9uN01NWllFRHBRcTF0NjU2dlNJZjdIenBpX0J3ZE03eWZWdmpGSFZjQTd2MXJsRkJycDF2ZFhiSkRtbGt6MWVOOWJaRHc4VWRsTGdpV1NQVmxvb1o3a2RHeGNWbmc1VC1qTDBNc2c2bU1tNFRqbUZKMjRhTzc5MlpjVDVXYm8ycWdj0gGqAkFVX3lxTE1zYTNtMThlcEJNQ2FnSEJ2UF9SUTN3dl9zdVdfaXJtYWttaVZZMWsxMkUyRjVxQVpJMHFtenBsV2dZVXVMSEtKenJtRDNWWWt4VkhYa2VoTVNITzJrX2N3MmJPa1Z2T0VUUVpNdDFZM1hSQ2EydTF0T0JOdW93S0I4YkZfaTM1V1JGbkJ4MXV1WXR2bFRfX2RLeXpCWTViZkUtQm1GVlpCRDNleDVCTm9MbGZ4YkdsZFRUTWp5S1NFbDhiYlVSZ3RpczliWFNiZFMxOFVEVk1UYkNJNDROeElGU016QUM5bFZEdGtwRjRBMWVIM2t6QndVcWpDMElkN1IxSDNvTXhZWms4eGFScnlDTENIVnc4TGxkVjBweE9yVXU0dUgteUtnQ0E?oc=5",
-   "pd": "2026-12-19"
   },
   {
    "t": "PWNSAT Phase 2 Scholarship 2026: Eligibility, Benefits & Scholarship Details",
@@ -341,6 +360,12 @@
    "pd": "2026-12-19"
   },
   {
+   "t": "Three international scholarships Kenyan graduates can apply for",
+   "src": "Education News",
+   "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUUd5U2xUVklzTlhQOENRWWRxU195eWhYVDlmR3BNdWxhWWduU2lHWGNPRzFzX3lQUE51LXAyckJDTER5c2g1QkU3dkpPam9fYndVOC1jemxJV1gtMmVoLVBtdGxiTUIwbmJOMGdZdHp2akNFRVNITG8wLVFqb1ZmZjY5NHJJWHJRMURlT3YtZkpBMnVHb3htcm9iclg?oc=5",
+   "pd": "2026-12-18"
+  },
+  {
    "t": "IIT Delhi, University of Queensland open joint PhD admissions; check eligibility, scholarship details",
    "src": "Times Now",
    "l": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSnM3d1RWVXRpT2dsa1dQcTBNcE45b0dVZ3NTdWxQS1NqSXhIYVFXbGVhbmJPUEpVdkl2U2VjZVJxUklkZTZLVkdFanQ2ckZtMEU5OENkbjljZlE1Y1hFRlVoNm1pMl9pNFFKWGlLdFBhd3NwaDdROXk1bGFXV29PRERIUDdVZ2ozbmFzUVlEWG90VGtvZE94bWFsRWVveFNNNGNsUHZhNlNyLWxpTUlPLVFkSEJzNFA1WFFpZUpZb3hlN3RsaGE0djJOOGhWWFJHOThLNXJRN0NxdnNCeHZGLVFyWG82N0lGeGJz0gHwAUFVX3lxTFB3N2M1S3ZXWnpMQ05qLWFTNEVJOEprRmxPQ2wyTm90UHRHYTlVZ2NCblp6bWhVY2QtRUEtdUtiUHU1b2lKVFY1NVZ6Vkl6aEdEdk4yQUl2eUJVLVR2a1BycnpkVWZnRGpnZWRVNG9FcG4yTmFxMURCazllcldta2VlWVVldmoyeHJRZXBMRjNvS3BPdUhfVlJuTDNRcWd4emZFMXBqcjZSODZSZDJrN2dXTEVxMFJib1dYOWpUbkpuYmdNWXhYY2hCQTk1TnZKa2VLNzhTYVVOcTRsbXU0elFGR0JZaU81TWRpYnlYNjR2WA?oc=5",
@@ -350,6 +375,12 @@
    "t": "AICTE Industry Fellowship 2026-27 Application Deadline Extended; Check Revised Schedule",
    "src": "Telegraph India",
    "l": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQXVrQ3VRVG9xd1FYaHhYSnoxV2h0MTljVlc0ajZsVlk5WnlmTENlenRXWl9hTHlYTTFGckdtbHNwajB2M0VsZk9UeFcyay02UURwTjY2dkdEZThvN2dVTmFxcEpjUHY5Z0hUaWZudjVSUXRKb1VTVVp5UnEwVm9SMjBsNmNiSVBtS0t4VkFYX2pjb01lUXlFWFVkQ1lRb3ZKbko5TTRJNm12MUl6c3dfXzFTUnJaaTNxeTB0QkVPZFZOcE5KT0hBQWljN0ZwSXVnYVFyNXBR0gHbAUFVX3lxTE5GdmtmZURUUG9NOWJXdGNMOHVFcGpldWl1OHVBZ2dtNUh2cnJfb2h5Y2FPc3ZKU2FqSWZEVmN2MFBlakVxWGZiY1FXdTBfWlFnNkUzUEl2eWh0a2JDXzFQT2M1UC1iMmRHZGx4UWw4SG9xMXhoeU5mM2d3Y00xTExvSFZqYmktTHhHUmZSVFgxeVduRk4tM0p0SW5Rb0dVVmJ5NWpodGRrdV9HYVI4dld4eVRGZnVqcm9FMm92dDRMdkpmdEdkaDlhMm93NXcxVXh3X3lYRzF4ZmNzdw?oc=5",
+   "pd": "2026-12-18"
+  },
+  {
+   "t": "Scholarship scheme for Maratha girl students in Classes 5 to 10 comes into effect | Hindustan Times",
+   "src": "Hindustan Times",
+   "l": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS0lCT1dEVXdQVkR3bGUtakEyU1AwcF9YX2R0SGVFalVzblhPUVNYUGtLdVdNOWxJYk9MYjdKbDNqd2cxU045R01NY2pxVjZ4S19tX1NxN0FkSXNSQ2ktRzVFUWZFbUdEdkFvS0x2YXZJX2FUZEo4T3puMHZmVUxaUC1aaXl1Z3gwWmRSY05JdS1qeWh1RXU1VnN5ZGVFZkhQMHpZQ0dxZEdSQnJ5SUFuZ3BiOTJwdEpIWmRtMWZ6QU4zOUU4YzJsNDlxSnZ6UVMwMkxCUG4xaWJxaFFkR2JGYlQ3djHSAeoBQVVfeXFMUGM2UVZGZlJVTHp4T1JWcTFUT29nWjEwTTVtbHVWYTh5UHNtSFVIMjQ1SWJ1eDNwTEM1dEF3MHZNR2xmTlUwMXVaeVdtV0Vyaktadzd5OWpsTDZTZzBSMG1QQkROMVRZSUt3b2dZcXMwazBrY2VoRGV0ODMxRm5aWjZSVjVJSHRMQWVmYXNMbzB2aGo2MXAwTzJEdkNSaGFpOVBVT3BlMGc3Qy1CanlFY0x3X1hhS3F3MWVjQVp3amxHUVlmbGRpNWJIYm9BaDZpWl9Wb0I3ZFlVd0xPUDc0Vml2ZHBybHRCSVRB?oc=5",
    "pd": "2026-12-18"
   },
   {
@@ -369,36 +400,6 @@
    "src": "The Times of India",
    "l": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPR1NfbHIyUVJKWVpYc3ZEcm9KSkx0S1p5NE1RemFia1F4VzN2SHFaZm91UFBBWXk1ZURfSk94SVVjRFZoS3NWbmU4U3IzNUNNSnZWMEw0Tmh3RW9JeHBBTHlSSE40MEZoVFBBSDBsLW14SkRDd1QtMEExOFAxR3JzQkNIZ2lWTk51WVFuOXNxSlhjRUVVSVJ3aUNlbW9aQWRDb1loTTl5Y05hX3JuTWQ2b1pIbUF4blJpazlvMTVJWUhSdnJmTF9GbmFXczBISnBUMHZWWTY3YUh6d0p6UTRSTU16dDVwWV9mNEJhek94bUM4Q3h0NXdDdNIB_gFBVV95cUxNUE5TWTdpNzZ0d3dpYUN3YXhXY0V5cG91dEZMekhreEJBT19TNHhtdmFfNVNFQW9oRnE4U0VkVE1JcjNjazdGQkFLOURrbS0tOEpKRFR4N2h6UEJzeXN0azFlWDg5R253aW5RS3VnbndCa3I2ajB4ZXNYYUZuWGFnX1FIemtfV054RTZVZVB3NzYtWHZRLV85dGNxeW1BSGxvdzVYZUZMTHh1VzRlNDRvdVNPSmdVN2RwRkNadXZ3VHh1UDlIX0R0aWE0S1h0T2gtWXRwa1kteG1Tdko2MmlYdGs0NUF2eXFlQ0pkN2o0ZmdmMGl2cmVseUdIdE1CUQ?oc=5",
    "pd": "2026-12-17"
-  },
-  {
-   "t": "Rhodes Scholarship India 2027: Eligibility, Stipend, Documents and Selection Process",
-   "src": "Education21",
-   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45WU9hNlpFeUJXY2dHRmpEWmVZWXgzWThJdnhkYy1oRmJKMFowc1lpdkNtV3B1TmFsRmlIenJraHRzaERlNWVoLTRtSl9BbWpoMHZOc3lpYklRM3B1Qi1LUTdGV2k?oc=5",
-   "pd": "2026-12-16"
-  },
-  {
-   "t": "HDFC Parivartan Scholarship 2026-27 - Apply Online for Parivartan ECSS Programme",
-   "src": "Careers360",
-   "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRE9DUzNjZEF6MnB1VDdadDE4TTlfMURxUGNwdDd4T3pSZXp2X19SVHJpUE9NTzRMOGZYSUZieXVGZVlfUlpFSFVJVkJmeWJrRlJidlJ5Nzd5WXk1SUdoRi1RSUhHS3lQNGtLRDNNZ1lzU1Uxa0xTSnFNNkdEUkE?oc=5",
-   "pd": "2026-12-16"
-  },
-  {
-   "t": "National Scholarship Portal 2026-27: Login and Last Dates",
-   "src": "Univest",
-   "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HdjZubXlBTVNhSTlOc19hS2dVMUtLdHZHVEd2Wm9mX0kwWC00YmVEdGtEOVk1RFg4X3I3QVNWQU5icWNibkFTa1VzLVpQaGJJdjVna09id01QVHBmZmFMQjdYbzNJODQ?oc=5",
-   "pd": "2026-12-16"
-  },
-  {
-   "t": "Medical Scholarships 2026: Complete List, Eligibility & Amount",
-   "src": "Careers360",
-   "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GSnBUQjBqUVNnalNYWURFT2o0ZWRtNGVGQjY0ZmFvMldfaEZfTmktUlAzYXFHN3BXTjFYaV9PYUNmNS1vbzcxX0hvUW4zcmZFQUViUktMbHZ0YTI4YlFrNHhaTnhTa1FRZjl0TE10R00tTTZpcDZTSlcwR0g2NFU?oc=5",
-   "pd": "2026-12-16"
-  },
-  {
-   "t": "Tata Capital Pankh Scholarship Program 2026-27 - Apply Online, Last Date, Benefits",
-   "src": "Careers360",
-   "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTHlYNmhCdkozQlN6TDVPSG5vM0NtdGdpd2MtYzBuWUpZWDR1Qkl1S2txTDVtSzJrSkx0QzdMdTg1Y1dueUtRR2dvSzktREtZUjlKak5lZENVMDdLdTJ3cGl0Y1lBQWhUekJuOFQyNXRrV0t3TmE5X2Q4c1ZhMVA5U2h2dXZvaXJOU3l3dEJR?oc=5",
-   "pd": "2026-12-16"
   }
  ]
 }
