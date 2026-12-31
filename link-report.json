@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "needs_attention": [
   {
    "kind": "Schemes",
@@ -119,13 +119,19 @@
    "kind": "Training",
    "title": "Infosys Springboard",
    "link": "https://infyspringboard.onwingspan.com/",
-   "result": "gone"
+   "result": "unreachable"
   },
   {
    "kind": "Training",
    "title": "Kaggle Learn",
    "link": "https://www.kaggle.com/learn",
    "result": "gone"
+  },
+  {
+   "kind": "Training",
+   "title": "C-DAC advanced computing courses",
+   "link": "https://www.cdac.in/",
+   "result": "unreachable"
   },
   {
    "kind": "Job fairs",
