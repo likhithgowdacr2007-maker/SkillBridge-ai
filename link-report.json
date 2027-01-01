@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "needs_attention": [
   {
    "kind": "Schemes",
@@ -137,6 +137,12 @@
    "kind": "Job fairs",
    "title": "Karnataka job fairs (KSDC)",
    "link": "https://kaushalkar.karnataka.gov.in/",
+   "result": "unreachable"
+  },
+  {
+   "kind": "Job fairs",
+   "title": "Rojgaar Sangam district job fairs",
+   "link": "https://rojgaarsangam.up.gov.in/RojgaarMela",
    "result": "unreachable"
   }
  ]
