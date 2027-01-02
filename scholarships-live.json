@@ -1,16 +1,16 @@
 {
- "updated": "01 Jan 2027",
- "iso": "2027-01-01T14:14+05:30",
+ "updated": "02 Jan 2027",
+ "iso": "2027-01-02T13:37+05:30",
  "sources": [
   {
    "name": "scholarship last date India students",
    "ok": true,
-   "count": 56
+   "count": 57
   },
   {
    "name": "scholarship 2026-27 apply online",
    "ok": true,
-   "count": 69
+   "count": 73
   },
   {
    "name": "NSP National Scholarship Portal",
@@ -19,18 +19,18 @@
   },
   {
    "name": "Karnataka scholarship students",
-   "ok": true,
-   "count": 23
+   "ok": false,
+   "count": 0
   },
   {
    "name": "AICTE scholarship",
    "ok": true,
-   "count": 25
+   "count": 23
   },
   {
    "name": "scholarship for girl students India",
    "ok": true,
-   "count": 34
+   "count": 35
   }
  ],
  "items": [
@@ -72,9 +72,27 @@
   {
    "t": "Punjab post matric scholarship 2026-27 for SC students: Last date January 31, 2027, Rs 245 crore budget, eligibility and how to apply",
    "src": "Education Times",
-   "l": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOMGhUOUdwWEVSMVA4TlVfT3B5MTN5X3hyTUZvc3RRLVJUM2NzMEdacURUYTdrSVdRMzFXOE5QcW9tYVpacFhPRkZrTlFCSmo1S3FjN1FwdGFaT3NnMkY2bXJTWGVDelloM3FYOW9fYVk1ZmEwX01KU0pmN0k1QlEyRjE2ZEVOZTk5dkNmYUdIa0s2LTZEWXhZdk50Q0RIVW80cVB5NklRSHV5aWxoOGU0VzM1RFdTVG5fSXg4eEt0WE43Mzc5eHNZZi1ma0ZYMTZ2Ym9RM2xBVkdsSTB2Y0ZPMWlJek52cWxJOXhHZ2w2bC1mVEwwMXRpU1VmYjl5UXRUTkg0MTZGSVBmQy1FaXVyTjFLb1RoQTYxU1Nz0gGgAkFVX3lxTE5sWmtPZ2hveXBfb1l2bV9id0VQVjJaVWxHVlJ6amR1b2wwREs5NEdEQ3FYRzNoejVsZDF1cHZuM1ZoLUhRMHdxc1BBSWZxalYyaUItNk0tN1NETTlKT0EtWDdWRlVFTUR4S2VKOGpBNzA4d21sRFhHNy1ibEFadTFzUjdjekRzdVV1bV9nOWI2U0piLUJKMHFHcVJ2dUtLVmh3dHppZnducWpZMDlWZWFKZU5ITHNXN2lsVkhjeDN2dEtPR1JKZGZHbHBPS0loa0Y3WldabXIzZlB3c1V6QURrYVJoRU41aTFjT2VqZXowR1lHbnllcTNReXJRamNSdlYtM19JLUd2eHFJRFFZLV8tcGNRaVZVY2ZtUl9lclRyQw?oc=5",
+   "l": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPMGZJNXVQNzFpSk5ScjFoWWlTdURoVHM4c2pZdS04RHJoRjJFUnlQSTdRNGtwOHUzdXlDcE56blg3akh6Slc4X1FfTlV5amtTS19nYUpoUTU5cGpVTjVPUlNnSFhCWEtWcXYyMHhaNTZqdjdWLWVxcHZjMW01NjB3ZEVSanR3VFA3X2RYSmVPczl1cnF1OHVSU3Azc1dISENzYW1YRWgzaHhQcGhmZWwxSEJkdDJhRng5ZVhCbm9pUHcxR2hFZUI4dTcwLW5WQTdSNGVaRUVhVnFnMkY4SGhIeWxVR0NSX1dnWU1LTWZuNU1aV01HVmZEbXhDanRRRnJDdzREdFZWNnlPS2dMdWF2WkpoRHlaVjhwQ0NmZkdNRGVwdmZrRVHSAasCQVVfeXFMTTUzLVN0dWRfMEdwREluazc2VFZrYno0dTVlZHBLNjJhRHRIbjRNR3RIU1lXOG9pWVJwc1FnOGg3cGwwSEVETjZuSXppcW5MckhqcmNYM2RIYjJVWHdaNDVpdy1JWWYxSjEwVXB1VTBucTVFMzEwR016QmpUekNqenN5VXFDZDNVY0xwWHFXTFNJY2lhRnFISmszY1VHUkxYNmN4VVZZSjJzWmtfa0ZiVjc4bzBEM2d0YlhXVU9QbzRSZEdCR3pvdHdhZmU1Z3dveVRXeU1YTUw2VW94a2lFNHBTTkktUC1JdGZRRW9Ua0ppVktfUmFUSEcxV19uSlY4WEFMREcwbHZPYWpnN05zRU93ZWQ0VUJhOGdZNHdPRFRGMk5xUk1wdWJoYXM?oc=5",
    "pd": "2026-12-09",
    "e": "2027-01-31"
+  },
+  {
+   "t": "Japanese Government Scholarship 2027: Dates and Details",
+   "src": "College Mentor",
+   "l": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TSF9BWFJLMXpMeHp1bW9CdXZyUkhXa1VLbWZMV2FobFNFVjRuZXk1ajJVODFJZ3lkU3Q3WVJpQS1mRXNhZnBvY2pvUkJyRE81UEt5OHAxUlNScW44d1FOTjNteFdSVDNBVi1EVUstc05tLUZURmc?oc=5",
+   "pd": "2027-01-02"
+  },
+  {
+   "t": "Punjab Benevolent Fund Scholarships 2027 Announced",
+   "src": "ProPakistani",
+   "l": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmlGOVJMbC1nQkpRb0g1R3pJOFd0RmljZWRzVGpDMkdMaWFYNDZfUFBsUjZPRXRnNHNLOXhjWV9zUlBEcXhsQWg2S2ZfRGJrYTdnSlVfb3puYWpFTlZGWFhBMVhEWEZHYldZR3FFWTRKclhESEE4eUd0dE5FR3FtamV4RWtid1JXU1BTMmRITdIBlAFBVV95cUxONy02clZpSmRwVjNnSk81LWV0WFZlNG1ITktaV091Q0JTb2tkQ0d4TXpQZzBxZUh4VXdWSWRHZEljQnB3S1M0VDZORy1GU1ZuNkU5NUwzWEVwYTh1NWxBNE5hQklsU2drR1dnRHZoNDlKaHFvVl9zVjljU0tpMi1pTHJiMlJselpISjhYVlZiRmd6VlZ3?oc=5",
+   "pd": "2027-01-01"
+  },
+  {
+   "t": "Indian Education in 2026: 7.03 Crore Students Get Free Textbooks, 2.61 Lakh Eligible For Scholarships Worth Rs 313.90 Crore",
+   "src": "Jagran Josh",
+   "l": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSU1SSlk0d0NhcHY5WXhkSUg1dnNKY2JHNU1IZVZyQkwxakdTVUhHdmZnbVVmTTlGdW1ud19JVzNQMXBxb2JncWdENWxIS195V2toLTJDbUZUczRxWWZqTzFjd09CcXlsNGw4MlY2dWx5SGtOamk4QTNtTG9kcDJOVVp0SW1MX3NFUWtPbWFOY0FuUUVTbWl1dTJfNG9lYjVMZVhZakRZLTN4NFVZTVlWSDBJQzNTbGt1WXhfTEJxc0ZVZXBxa0R2NXFqSG9wRDA4ZTNKTlNZX3UwZm50NzYxdFhlUHhiNU1kdjlOQTZCTkjSAfcBQVVfeXFMTkdhZ1JHR0FaR3BkSG5xazZLYVZwLTJSWDFZbGpweVlCeEdBbVRqMVJULVNFWGEtQUh2aGsxcXhkem01X0RsVy1uaTZJVFlUcFpsYzMzY2VzN1pzR2RkR0RWY1RsNGFGcHBUSU9xYWJMdmJaZFhjTmxkVFMxMWFGTFpKTFBieV9ubWlaNXRQejQ5RlFIeGRQaWQ5TkM2MDJQWHJmdDcxXzFLSWVlRm5HQTVOSU9KekR4TEQyUVVxb3FhSXJubGhpSEZJMXBXeTl5S0FUTVQ2dGZCejNxSmp6OVp0T3M2TXRtVWEzSTBkT1dEX05zaU9xYw?oc=5",
+   "pd": "2026-12-31"
   },
   {
    "t": "Dec 31 Last Day: NSP Scholarships Close for Students",
@@ -143,12 +161,6 @@
    "pd": "2026-12-30"
   },
   {
-   "t": "C. Hayavadana Rao: A Giant of Indian Scholarship and Journalism",
-   "src": "The Dharma Dispatch",
-   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE50cmtacTg3dUMzM0JhS2tRdnZlNVh6S3MxRkF0dUxjQUZnbURyR1gtSmRXc0Zvb2lTS05lTDktc2Q5UzZpN2VnTER2NzJ5UDJHa3Z5TkVnOFJ6OUdwSXhUclBEckNYdk5xOVVQZWJJVlVSQQ?oc=5",
-   "pd": "2026-12-30"
-  },
-  {
    "t": "Two-Year PGDM Without the ₹20 Lakh Price Tag: How Merit Scholarships at Badruka School of Management Change Who Can Afford a B-School",
    "src": "Republic World",
    "l": "https://news.google.com/rss/articles/CBMimwJBVV95cUxORzlSSlZYNHViUGQ5Rk00eW1TSU1IelJvYVFybkpsdVdoS042d3ZVcmtLTl9yUmg3N2JFSHlWeHZZVmx0Q18tcXFBVTdzNVU5UHRGa1FhVDNQWjJmV2t2Tk9fb2RCWXBDZDdoWlNFM2FOZTA0ZUo2blAyN0RKYlF6NW5fakpxR29TdlBhVnV2bFZvYWJjbWd6cDhZdlkxVGRpUzQwMXl0cDRONGhhS2k1SkdoV2dvcmFBbnkwemNQd0lYZGxJYWwwRTdfa0VJeXFFZENQSkRpZkR6MUt3VnVURVBFTkdYckdWRFVqYTB0aVlSaW92SnNCdGxuMHo4d3g0LXBzaE1NSV9YV0VuRDU2cUllUzBadzRCMndj0gGgAkFVX3lxTE5PcV9zR2FacFdLVzduSERCZ0sycExGdDVzV096V2ZXeHhpRTAyMjdxdXhySnBPVk8yaGg2WXM3cnlaZDJuX2NJSGlwV0hka01pNjBWTnpHRGVGUnlzM3ZCcVBmUXctc2ZNQXEzVGNXdlZIakZiWTZWQVRRWV95U3pNUlhwbktueU5VNG9fd2hYOFlKNHZ6UkJWVlVHc2o0U3pGN3hieXJ0RWg0V0ZfYXBRQnlsa0lNRDgwNVU2T25uYm9OVlNkYkFYRTlXY3pzUGNPWUotSkFmbEpGU1pQeDYyc192TEh2QnhFb3IteHhIZmtLSUtlRW5rRVNJOFczZWlWdFRubHNaUzRGY2M3WUNJVklBdk1UcTd3WFoyRnRaLQ?oc=5",
@@ -164,12 +176,6 @@
    "t": "National Scholarship Portal 2026-27: Login and Last Dates",
    "src": "Univest",
    "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HdjZubXlBTVNhSTlOc19hS2dVMUtLdHZHVEd2Wm9mX0kwWC00YmVEdGtEOVk1RFg4X3I3QVNWQU5icWNibkFTa1VzLVpQaGJJdjVna09id01QVHBmZmFMQjdYbzNJODQ?oc=5",
-   "pd": "2026-12-29"
-  },
-  {
-   "t": "Reliance Foundation Scholarship 2026-27 Result: 5,100 Students Selected, Check Amount",
-   "src": "theopenpress.in",
-   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45VEJwbHdCajNwaVVKVHVYN2xTTC1VTG4xdkVrS19vLVJjdWVXOWk3ZC1qQWVOMl9CZzRLclVDdUJDc0ZCUmZwelpaWEpwUjJMQ1pDZ2tWT3U3dzVxVWlJLTJDdU11R2dtcDRhLWRiNjQ4SGRNSnU2ZG1B?oc=5",
    "pd": "2026-12-29"
   },
   {
@@ -257,12 +263,6 @@
    "pd": "2026-12-28"
   },
   {
-   "t": "Shah Rukh Khan PhD Scholarship: First Scholar Graduates",
-   "src": "College Mentor",
-   "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxSHNKazBXT1l6Z3ZsOTZTX0F0ZUNwMXB1UHVVenk4MFItM3NwNFBLQmFydC1WLXlwU0xLNXFxcVgxQkl5Ul9qeVEyWDI4RmFoTlh1dlVuY2FFd19oRlhyRjVXenEwRHFHZU5tdTV3?oc=5",
-   "pd": "2026-12-28"
-  },
-  {
    "t": "West Bengal to double Kanyaratna aid to Rs 2,000; expand scholarships for Classes 5-8",
    "src": "The Indian Express",
    "l": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbjFCUkZKaDVwU0RPTGJQaG5GbFRFMkhqUzFpMVNlZzJNTzBLWllxU09BYTJZWkk2elRiSnV2YWtmUWVCcDE1MkNWRm5PV0RqaFJVSlIxaEwtZDF0Sm53c09QVk5MY0djOGtFNWxreDBfazV1cTN1WmJGUnNFQlNJdjFtX2RaZUIwbkVMcmY5a29hWDlyQk40cWdfZEFSZVF2UTZVOGlvU252RnRydG9NcWJTbEhKMzM5TWt5SDZDSHBXVjFVZUZGMUdNLWdoWU9oaVHSAdgBQVVfeXFMTjJiRjhPOHRVb2hTUWFlRU9pWWhQdlJtOVJHTzhTSFR5aU9RQmF1aHRVUFlRRHZvTjJhRFR0MkYwdEZpdndVcXpJRGgxSEgwcUNEeEszMjZaZFd3V0lKV1dlTWpjZkJUcHI2NlFHaDhSREJqRjRHaVFfdU5yQklQVThaMEZkc3NpeUNMU1prRXpzMXpiWW5vV2NFUGtZNHZWNWZRVWw0WWxGb3hnYmhHVjlQSmlvN3FaMmVKeDU1eTRRNzZ3SlhvTzNZRUxiWm5vVVk0UF9NcDU3?oc=5",
@@ -293,9 +293,9 @@
    "pd": "2026-12-27"
   },
   {
-   "t": "C. Hayavadana Rao: When Scholarship Was a Calling, Not a Career",
-   "src": "The Dharma Dispatch",
-   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0WEVsMzVVd09LdUdqUi1WTTdzcllmVUFSXzA0eTZXdmpHelJOa25WdEx5aE50RW1OOEk2TEVHeWFhZklKZS0wS2s5RU1oMlgyZUNFZXduekljSGJyaFJWWVIyTDBPdnpTQWZ3Y1p2bVdmUQ?oc=5",
+   "t": "IIM Kozhikode Fees for MBA 2027| Check Fee Structure and Scholarships",
+   "src": "Shiksha.com",
+   "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRzBWWmV5cGlya1VGUDJaMFJkdnJFX1BtNEVDRWZQU3RvZ1hhRGd4YzVhbHYtZlZELTBQNW5TUlBhUl84M1hDVldnMTBiSlJncHBuTGoxMWhlYjVuLU1ZWGJwTXFRa0t4S09NaktGYTVLdnhLUTFwQ0Q1cllSX2pHc3E1dlVIa3BEbS1LbUkzVktkYVpyWWprMTRhejh6elpHb00yY1h0UGhUOEhWRGRJSHVNOUdMekxDQnZIQkMycw?oc=5",
    "pd": "2026-12-27"
   },
   {
@@ -308,12 +308,6 @@
    "t": "NMMS Scholarship 2026-27 Apply Online - Application Dates, Eligibility, Result",
    "src": "Careers360",
    "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93TnVqT2ZpVU9aZnMxY3BzTGlvdzBRaDJlME96eFBfNC1NcFJ4LVE1MDMzR3ZKRkNQdUZ3SXJ4YzZuVnh3dGZtTjFJUk5kQzh6VmNramZES2JBajBQYnMtcFZMWlZ4djMxMjZZR0xhRU8?oc=5",
-   "pd": "2026-12-26"
-  },
-  {
-   "t": "Trisha Educational Institution to conduct ‘Disha Scholarship Test 2026’ on December 27",
-   "src": "Udayavani",
-   "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUlFENVE2NmtqNkYtS3I3Q0piOEFmYkV4X0htODExaGVLdHJqZkZNZTk2bExHaVI1bGYwMmhjR0o0YTRPZ2YtWmpSQmlUNUFaZnpDN1ctcWFHME91WGdIRmRLQWFiejZsa3l6LWROMXNaQUJiSXgyTGJtMFhWNzVRRlEwNUREOGZzTkZiNHpHYnAwVkF5andhNDlzVTdLMllpZTFjdjg5bHUtcXppZWdtXzdmWnZHcG91WkkxR1JJb0xzTUxyM3N1QUZTNA?oc=5",
    "pd": "2026-12-26"
   },
   {
@@ -359,6 +353,12 @@
    "pd": "2026-12-24"
   },
   {
+   "t": "WIM Pratitee Bordoloi wins Ambit Scholarship worth ₹3,49,000",
+   "src": "ChessBase India",
+   "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU01uVkNwcWR3cnYzUDNGbG0zNmkyMU4xLTR3cXlqMW9NVU1MVHdaeG50aUtEYUpzX2tCdmlIVHNwYXlubGhtR00tOEVDQmh4MnJtWVd3ZXMxZXBZSS1KZUJmallOVmo3R0Q4VDAyeEZ5LTNiSElYMndCd1dRTUltVmtNUQ?oc=5",
+   "pd": "2026-12-24"
+  },
+  {
    "t": "BITS Pilani receives $1 million alumni pledge to fund women’s scholarship, boost AI Research | Education",
    "src": "Hindustan Times",
    "l": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZzJ3bVkwSUhCaFBFS3dXM2xlOWxDTGxwNEE3LVNFRjRZWFgtX1ljRFNWUFYyVlNqTHU3bnpEX0FEcjQzZktKTmV4Rlo0dDVSWTlNQVBnNWZFVWJUMjNiaXh3d0lmRng3RkdlZzdRSHptQkEybFlnOXh1TDdRc01ETEdGTFpUUUIzWU5xZ3NRWi1qUmxEU0l5amN6ZVlibmFEemFvX29BMzc0Vlg3T2FtQmdzQUk3VkhxMjFSTmxja1laZ1hIclpmZ3RTZlVmUHotdG5GeGxSQ2c4R2VjbE5WajhkeVNwUE5fSDdpVGF30gHzAUFVX3lxTE52Ym5NbUhUWTdJT18tNE91VnF1VlNHdGhWMmNyWDNlQjNuUHVNeWI0XzJabGxKS1pkc0t4U28wSl9xRzByV0o0MEtDVEVIckU3UlZ3TDg0bEZ5Sk5aS29xVEtJbExxQWpOaDFDUllMTTV1S2hScXFsa1c2TWR2U0hGNDJ2OTVRMl9GRVU1ck1tZEEwV2VWMEdmSlZtY1duQUNFTER5b3RpWXFremdheGtGMDctSlhpVFg4TnRuMm1sNUNXRzJqa25nU2ZobVJTSzFMZDZ1cGEyRk9EeTVJQ3RScVdid1JMeFpKSTNZSUdGZVBkOA?oc=5",
@@ -383,21 +383,21 @@
    "pd": "2026-12-23"
   },
   {
-   "t": "Superior University Opens Spring 2027 Admissions With Scholarships",
-   "src": "ProPakistani",
-   "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTjJuUFN5d09mVnZ3NEp2emRkY0dQdm5ZRjVHc3dEYlhVUWdwbF9MbGY4YXEtNGRZOW1RRDN2SUc3emVfNjh2SHNBeFdCbW1SZnlkbnBER2EwdW04bHpUTVk2c3Jya1hoemhVei1fdUI1RGNWWTFQb1BxTlRzYlFreDAxVVJLRktPUC1UcEhRcW13R2VITEFUOXRlbDRIaGJsWEN6VtIBqgFBVV95cUxPMkhvc2lzNU9MYTUyNlh2UnE3NW4zYURVdmN4SkZzN2toR3ZZWlZubndlWFdPSHFJZU1yV3I2OU40QlNUaVNIMVJxcGtOX1JVRXBaTHhwRGZSbnZXTENwMFptSUZJWVVIanZaRnVwQzBMTzhOeGFmdFMxcjBIQ0tPTHZ6RmVONzc1M2hmSFJvanA1NG1BVThvQVJ6Vll5Ul8xUC04UU1sRGtFZw?oc=5",
-   "pd": "2026-12-23"
-  },
-  {
    "t": "Ministry of Social Justice and Empowerment Strengthens Educational Empowerment of Scheduled Caste Students through Post-Matric Scholarship Scheme",
    "src": "Press Information Bureau",
    "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JSGtMQ1lwQVBkc0ZTZ0VMcllGdmVuUy1FeHFZb011UVhuY3NtYmEyTDFralhEbjVtNEUxUXlvekJseEJnak1sYjM0T2YtWVVYN21lR25oOEVXT2dsbFVsXzdFM0Fqc3lyY2hmZXMwWk11QldpUWN0VUtR?oc=5",
    "pd": "2026-12-23"
   },
   {
-   "t": "Fully funded study abroad scholarships for Indian students: Gates Cambridge, Clarendon, Eiffel, Erasmus Mundus with January deadlines and benefits explained",
-   "src": "Education Times",
-   "l": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOUGpVVDU5WVFZSk9EY05aVG9GT2RGcjY3czhxTFktcWpMQ1VjYTZ1ODVFdHc3Z2hRUGRQZFdjNnE3ZWdmZHJPNVVoS1JEMy1ZbW03S0ZBdE82Yjk1bUNtRXpSZ1NjVTh4UEVDcjV3UDJYbUl6eU5TbktlR1U5OE9sU3J2bXpVSUJIQWdEck1yWERELW9kS0dWYzlEVXBKMnNqaDBsTmMxTm5PVC04TzNfdVU1ZmdWRGl6NmhubHlkZ1Zzd2xxdV9iYXdpQkV4Y3BQY3pTREJ4WC1qdmo2LWtudEVTODdXSU12UkxSNVVBekpGcWNsVTRSUmQzVXk4d0RWZ09TbW9sQi1mSGY4aFRNLWZUdGkxck9EVG9MTURzSzlzOGlYN0xpQ9IBrgJBVV95cUxPeXpMZl9tQVhlWkxfYjllV01oNzNoYXVieFFNVEpiT1BqVmtQbHA0R29pSEpMTHVXUEY5aUVfMDdlVndYdy1KcDZFVzRVeEktY3hrTjZ6ZFpWV3FpRFlVU2tCX1lrZ1QxajJuOVVGa2duOTd5VU9qS29PeFl6ZXhXTXRRNHU4dE1xN2o2UXdxazVTYzFwX01XaktDS3FKaVBVZElNMWx4eUFmZnhVZlFQY20zcGZGdFl1djRLTnJqYVF2QlUzMlgzTVNZSmhwbFdLS29PTl9MQi03b2dldy0wS1VrTzJhNGxlcEFFdlRNV002a2JvQk9HV1ZwMjRoeFQtcUZTcVdzbTBGTDh2dkdSZWp1VUM3by1la051SHg5YmpldXYyazQ5d2Rkbk83dw?oc=5",
+   "t": "Scholarship Roundup: December 23-2026",
+   "src": "MorungExpress",
+   "l": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45YTJqM2Q1WFhELUY3N2d1U1VXemplU3VhU3dYd29YSW1qaFh6ZHJvSklYbDB6TXZ0UGthUjRRd0tRNEszZ19qX2x2VkRJalVYa2RlZmdNdWRFRFh1MEVpb0JQc0xLZ29pb245WTRkQl9KWmlO?oc=5",
+   "pd": "2026-12-22"
+  },
+  {
+   "t": "100% Fully Funded Scholarships in Germany for Indian Students",
+   "src": "Shiksha.com",
+   "l": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYU4zUkxRRUhxSHlNRGg1TnctZ0F6eDhvQ28xems2aVdGQy13VjRfLS1QZUpTNlJQZ0VFVS1ackJicnRvRTRLZDVINkhsWFBrRk5jd1V3WWNkSGNxUzhVZ1kyNmFRZm1PVFRTd1p4OVBla1FnXzBYak41TDYteFV2eVVGMGFnX1hsX1VMbE1xR19HOGhsY0ZQYTV5QnNLdFZYdW9Ic1oxTEFKY0RGRzJxLQ?oc=5",
    "pd": "2026-12-22"
   }
  ]
